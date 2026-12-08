@@ -1,5 +1,12 @@
 # 🏦 Banking Copilot
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://banking-copilot.streamlit.app/)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+![Tests](https://img.shields.io/badge/tests-75%20passing-brightgreen)
+
+**▶ Try it live: https://banking-copilot.streamlit.app/**. Sign in as a demo customer in the sidebar to try the account features.
+If the app is asleep, click "Yes, get this app back up" and wait about a minute.
+
 **A grounded, guard-railed GenAI assistant for retail banking in India.** It answers customer questions
 from official RBI publications with passage-level citations, performs account actions safely, and runs
 financial calculations deterministically. It's evaluated like a production system.
