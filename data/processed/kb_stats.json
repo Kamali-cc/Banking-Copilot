@@ -1,0 +1,35 @@
+{
+  "total_chunks": 1201,
+  "duplicates_removed": 1,
+  "documents": 41,
+  "by_source": {
+    "RBI FAQ": 875,
+    "RBI Regulation": 280,
+    "Bank procedures (Bitext)": 26,
+    "Bank FAQ (curated)": 20
+  },
+  "by_category": {
+    "Payments & Transfers": 224,
+    "Cards & ATMs": 79,
+    "Deposits & Insurance": 39,
+    "Complaints & Grievances": 39,
+    "Loans & Credit": 127,
+    "Other Banking Services": 154,
+    "Currency": 84,
+    "NRI & Foreign Exchange": 154,
+    "KYC & Account Opening": 262,
+    "Fraud & Customer Liability": 21,
+    "Fees & Charges": 1,
+    "Accounts": 7,
+    "Customer Support": 2,
+    "Branches & ATMs": 2,
+    "Digital Banking": 6
+  },
+  "by_doc_type": {
+    "faq": 895,
+    "regulation": 280,
+    "procedure": 26
+  },
+  "avg_chunk_chars": 628,
+  "max_chunk_chars": 2542
+}

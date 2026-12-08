@@ -1,0 +1,24 @@
+# Runtime dependencies (versions verified together on Python 3.12).
+# CPU-only torch keeps the install small:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0
+sentence-transformers==3.3.1
+transformers==4.50.3
+huggingface-hub==0.26.2
+faiss-cpu==1.9.0
+rank-bm25==0.2.2
+scikit-learn==1.9.0
+joblib==1.5.3
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==25.0.1
+groq==0.37.1
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pypdf==7.3.0
+requests==2.34.2
+python-dotenv==1.0.1
+pydantic==2.13.4
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+streamlit==1.40.1

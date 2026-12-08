@@ -1,0 +1,2 @@
+Drop PDFs, Markdown/HTML files, or CSVs (question,answer[,category]) in this folder,
+then run scripts/build_knowledge_base.py and scripts/build_index.py.

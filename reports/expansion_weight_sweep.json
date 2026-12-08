@@ -1,0 +1,30 @@
+[
+  {
+    "expansion_weight": 1.0,
+    "candidate_recall@20": 0.981
+  },
+  {
+    "expansion_weight": 0.5,
+    "candidate_recall@20": 0.986
+  },
+  {
+    "expansion_weight": 0.3,
+    "candidate_recall@20": 0.99
+  },
+  {
+    "expansion_weight": 0.2,
+    "candidate_recall@20": 0.986
+  },
+  {
+    "expansion_weight": 0.1,
+    "candidate_recall@20": 0.99
+  },
+  {
+    "expansion_weight": 0.0,
+    "candidate_recall@20": 0.99
+  },
+  {
+    "expansion_weight": "no rewrite",
+    "candidate_recall@20": 0.986
+  }
+]

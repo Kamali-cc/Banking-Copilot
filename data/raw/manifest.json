@@ -1,0 +1,385 @@
+{
+  "rbi_faq_274": {
+    "file": "rbi_faqs/faq_274.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=274",
+    "fetched_at": "2026-12-07T06:02:13+00:00",
+    "sha256": "784e2d92cf5f5f90917895c9633a4e71da6f0c4b680c445785865ef991ce509f",
+    "bytes": 78318,
+    "title": "National Electronic Funds Transfer (NEFT)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_275": {
+    "file": "rbi_faqs/faq_275.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=275",
+    "fetched_at": "2026-12-07T06:02:15+00:00",
+    "sha256": "a4bee3a295e3fd04c9410522ab23fd887f6afb974bc268cfc1a162eb3472d51a",
+    "bytes": 77379,
+    "title": "Real Time Gross Settlement (RTGS)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1498": {
+    "file": "rbi_faqs/faq_1498.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1498",
+    "fetched_at": "2026-12-07T06:02:18+00:00",
+    "sha256": "b050aad9a3b6a702f8422b1e99f14ca85cbe8e5f9d126c3e5e12eb4e2f38a8c6",
+    "bytes": 67094,
+    "title": "Card Transactions",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_2917": {
+    "file": "rbi_faqs/faq_2917.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=2917",
+    "fetched_at": "2026-12-07T06:02:21+00:00",
+    "sha256": "a51545fc4984abfb7f07ef353083c9fc27bb14d514ed3528c416fb5cd02dbf88",
+    "bytes": 66962,
+    "title": "Device based Tokenisation - Card Transactions",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_2812": {
+    "file": "rbi_faqs/faq_2812.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=2812",
+    "fetched_at": "2026-12-07T06:02:23+00:00",
+    "sha256": "39fb5fa64cdd7e2ff89e44c262d609b070a2f5dbbb4c4ce4d9b8ae9377af636c",
+    "bytes": 97168,
+    "title": "Prepaid Payment Instruments (PPIs)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3149": {
+    "file": "rbi_faqs/faq_3149.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3149",
+    "fetched_at": "2026-12-07T06:02:26+00:00",
+    "sha256": "9739dd1bb585776f59e50676d7cc769e951fbcac92d96d2470a3ccdd7312a5d2",
+    "bytes": 65124,
+    "title": "Cash Withdrawal at Point of Sale (PoS) Terminals",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_497": {
+    "file": "rbi_faqs/faq_497.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=497",
+    "fetched_at": "2026-12-07T06:02:29+00:00",
+    "sha256": "218dca5dc41ca4b76231bde3de2bcc750a157e65c707c7e70f61f3e59d93363f",
+    "bytes": 74279,
+    "title": "ATM / White Label ATM",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3878": {
+    "file": "rbi_faqs/faq_3878.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3878",
+    "fetched_at": "2026-12-07T06:02:31+00:00",
+    "sha256": "e9764430a0c2def972e1572b1c25448333ceb077a806a2e3644cb635559521d3",
+    "bytes": 73196,
+    "title": "Cheque Clearing",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3686": {
+    "file": "rbi_faqs/faq_3686.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3686",
+    "fetched_at": "2026-12-07T06:02:34+00:00",
+    "sha256": "731f235b7f45fb30c89b072d4daf21df9c60dd79fa435c940d5b2a02d8341f63",
+    "bytes": 82465,
+    "title": "Digital Rupee (e-Rupee)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3415": {
+    "file": "rbi_faqs/faq_3415.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3415",
+    "fetched_at": "2026-12-07T06:02:36+00:00",
+    "sha256": "3d709c942cc958dd0c041369e7ff1efd402c4b25e04bfbdab44f3c9eb2cf6e32",
+    "bytes": 66896,
+    "title": "UPI-PayNow Linkage",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_420": {
+    "file": "rbi_faqs/faq_420.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=420",
+    "fetched_at": "2026-12-07T06:02:39+00:00",
+    "sha256": "464268a90b5cc32329442f1a18cecdc0e045a172fb74c4b426f33fbcfa0c47c5",
+    "bytes": 83110,
+    "title": "Payment and Settlement Systems Act, 2007",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_272": {
+    "file": "rbi_faqs/faq_272.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=272",
+    "fetched_at": "2026-12-07T06:02:41+00:00",
+    "sha256": "b131487805daba42ece37200b4c9ba1a58b0b6b5f55460c18573da64affe88f9",
+    "bytes": 75637,
+    "title": "Deposit Insurance",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3407": {
+    "file": "rbi_faqs/faq_3407.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3407",
+    "fetched_at": "2026-12-07T06:02:44+00:00",
+    "sha256": "05c064181a8c220d6f5f4eeb64769391523d12cd19576d903e7a5136a787a90d",
+    "bytes": 87081,
+    "title": "Reserve Bank - Integrated Ombudsman Scheme",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3578": {
+    "file": "rbi_faqs/faq_3578.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3578",
+    "fetched_at": "2026-12-07T06:02:46+00:00",
+    "sha256": "5e2cb3d43b1179404d057a4ca0bb52b85cc0bf502c5ebf9ef7a5d3c08036d062",
+    "bytes": 69581,
+    "title": "Depositor Education and Awareness (DEA) Fund Scheme",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3579": {
+    "file": "rbi_faqs/faq_3579.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3579",
+    "fetched_at": "2026-12-07T06:02:49+00:00",
+    "sha256": "9323e03ad55ab1e88b7a888ba636ca3f23a4a09555379ddbe253bcd506084843",
+    "bytes": 64412,
+    "title": "UDGAM Portal (unclaimed deposits)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_701": {
+    "file": "rbi_faqs/faq_701.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=701",
+    "fetched_at": "2026-12-07T06:02:51+00:00",
+    "sha256": "94fdffd02b8cc78493a1493150caa62a1f8eae2f8c10c65044d25c37c938a75c",
+    "bytes": 161924,
+    "title": "Housing Loans",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3372": {
+    "file": "rbi_faqs/faq_3372.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3372",
+    "fetched_at": "2026-12-07T06:02:53+00:00",
+    "sha256": "763a92e1ead623841ae56dfcf66e1f3117124680fc1f1fd9d407df26049ec29c",
+    "bytes": 64138,
+    "title": "Education Loan",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_966": {
+    "file": "rbi_faqs/faq_966.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=966",
+    "fetched_at": "2026-12-07T06:02:56+00:00",
+    "sha256": "df6ff491838337953da180c7ce535fffcc87c10499c127e7bf51ceabf251d9d2",
+    "bytes": 87471,
+    "title": "Micro, Small and Medium Enterprises",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3138": {
+    "file": "rbi_faqs/faq_3138.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3138",
+    "fetched_at": "2026-12-07T06:02:58+00:00",
+    "sha256": "fb844ba920350e99b3932f5111f90dead66dc2adc62e9bd6a499e94bbf594f76",
+    "bytes": 66915,
+    "title": "Trade Receivables Discounting System (TReDS)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1105": {
+    "file": "rbi_faqs/faq_1105.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1105",
+    "fetched_at": "2026-12-07T06:03:02+00:00",
+    "sha256": "740dcb45b81d5f7e648131c2f4d12d779d9c99d448c5bf192283076034d2f8db",
+    "bytes": 98653,
+    "title": "Priority Sector Lending",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1690": {
+    "file": "rbi_faqs/faq_1690.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1690",
+    "fetched_at": "2026-12-07T06:03:05+00:00",
+    "sha256": "afa76b9b36b4817f38bd2a40f24521b7f23478d1d182a097b001d25b00b3e3b5",
+    "bytes": 73338,
+    "title": "Gold Monetization Scheme",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_354": {
+    "file": "rbi_faqs/faq_354.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=354",
+    "fetched_at": "2026-12-07T06:03:07+00:00",
+    "sha256": "cee7a118a35017b3e61319198ed496f2270688130ea5160c1909bdb52ba6f667",
+    "bytes": 68307,
+    "title": "Payment of Pension to Government Pensioners",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3158": {
+    "file": "rbi_faqs/faq_3158.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3158",
+    "fetched_at": "2026-12-07T06:03:10+00:00",
+    "sha256": "beef3ee009251af4e82a3fda6e9d8c78a0d1a02470507249e9c1c36c00130ad4",
+    "bytes": 110609,
+    "title": "Indian Currency",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3443": {
+    "file": "rbi_faqs/faq_3443.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3443",
+    "fetched_at": "2026-12-07T06:03:12+00:00",
+    "sha256": "34e6b2a00dacd50cde54fc91d42a0c84d12add0a5aa1e2596604f7fedf240523",
+    "bytes": 67547,
+    "title": "Rs 2000 Banknotes - Withdrawal from Circulation",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1167": {
+    "file": "rbi_faqs/faq_1167.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1167",
+    "fetched_at": "2026-12-07T06:03:16+00:00",
+    "sha256": "905e6530924e43acdefbb43f4901ee359f13d054e348da83a62885490a638926",
+    "bytes": 147797,
+    "title": "All you wanted to know about NBFCs",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3": {
+    "file": "rbi_faqs/faq_3.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3",
+    "fetched_at": "2026-12-07T06:03:19+00:00",
+    "sha256": "87b448f66a6bd1d3490cf839af9bcd5797caca665cc12486b00b25cb2da16324",
+    "bytes": 86829,
+    "title": "Accounts in India by Non-residents",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_357": {
+    "file": "rbi_faqs/faq_357.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=357",
+    "fetched_at": "2026-12-07T06:03:21+00:00",
+    "sha256": "5a1a01bc43b16d37ec9678d5099b6af5b0023321dcc8c49cab2955d7f3a77f9f",
+    "bytes": 73621,
+    "title": "Foreign Currency Accounts by Resident Individuals",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3259": {
+    "file": "rbi_faqs/faq_3259.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3259",
+    "fetched_at": "2026-12-07T06:03:24+00:00",
+    "sha256": "cc72901c1bca5ba4a5724dc602269137587964b38806a68cfba7083541c88cf4",
+    "bytes": 66736,
+    "title": "Special Non-Resident Rupee Accounts",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1834": {
+    "file": "rbi_faqs/faq_1834.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1834",
+    "fetched_at": "2026-12-07T06:03:26+00:00",
+    "sha256": "80a69279b6f784597c83c7aa16fd3f35296c58964a9fe10abf464a5acf7e8a42",
+    "bytes": 91401,
+    "title": "Liberalised Remittance Scheme",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1692": {
+    "file": "rbi_faqs/faq_1692.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1692",
+    "fetched_at": "2026-12-07T06:03:29+00:00",
+    "sha256": "ff593acee458a43f7fb53592a839c9466a2985a16f4d17cc5d34fdf3f2b601fc",
+    "bytes": 70151,
+    "title": "Money Transfer Service Scheme and Rupee Drawing Arrangement",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_350": {
+    "file": "rbi_faqs/faq_350.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=350",
+    "fetched_at": "2026-12-07T06:03:31+00:00",
+    "sha256": "e40f71dc45ab93ba90349b9a037ee80dba139e483fd724df675301cc9723375e",
+    "bytes": 68602,
+    "title": "Indo-Nepal Remittance Facility",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_17": {
+    "file": "rbi_faqs/faq_17.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=17",
+    "fetched_at": "2026-12-07T06:03:34+00:00",
+    "sha256": "6bce18ec138f0db1ccf3847a496c572a53f92a452c9ae2bf7c4f1b7815bdca95",
+    "bytes": 67822,
+    "title": "Remittance of Assets",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_1855": {
+    "file": "rbi_faqs/faq_1855.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1855",
+    "fetched_at": "2026-12-07T06:03:36+00:00",
+    "sha256": "7ab02ecddd54ee771277cb9d6b1113f1da7de63f9db633cbb98e510ec5125ed3",
+    "bytes": 77117,
+    "title": "Purchase of Immovable Property (NRI)",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_829": {
+    "file": "rbi_faqs/faq_829.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=829",
+    "fetched_at": "2026-12-07T06:03:38+00:00",
+    "sha256": "b2e77124967f2deb8524a54bcd0d81ca129d80014ef150612fa918fc8ec821a7",
+    "bytes": 78324,
+    "title": "Miscellaneous forex facilities",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_24": {
+    "file": "rbi_faqs/faq_24.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=24",
+    "fetched_at": "2026-12-07T06:03:41+00:00",
+    "sha256": "3cdc2b0c54504a1ea85b1f957631e0bd424343b7e6d77556ec7e8e22e785edc5",
+    "bytes": 86276,
+    "title": "Money Changing Activities",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_505": {
+    "file": "rbi_faqs/faq_505.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=505",
+    "fetched_at": "2026-12-07T06:03:43+00:00",
+    "sha256": "86453d9b7c1c1217fa253349eb26fef055c7d6c653fa7bed434e257759240494",
+    "bytes": 73379,
+    "title": "US-Dollar Cheque Collection",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_faq_3573": {
+    "file": "rbi_faqs/faq_3573.html",
+    "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3573",
+    "fetched_at": "2026-12-07T06:03:46+00:00",
+    "sha256": "98cbdb297729eb1a86ba7590cf44356119725bce50992c577b68643dcda5700f",
+    "bytes": 74841,
+    "title": "Business restrictions on Paytm Payments Bank",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_reg_kyc_master_direction": {
+    "file": "rbi_regulations/kyc_master_direction.html",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+    "fetched_at": "2026-12-07T06:03:50+00:00",
+    "sha256": "56b5378dc4c4c6786bb19f4c79f1170a9a62374769201400a69b2a5e35e23ce6",
+    "bytes": 937664,
+    "title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+    "license": "Public information, (c) RBI"
+  },
+  "rbi_reg_customer_liability_circular": {
+    "file": "rbi_regulations/customer_liability_circular.html",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040&Mode=0",
+    "fetched_at": "2026-12-07T06:03:53+00:00",
+    "sha256": "f21b9c2824f45c8856209c0ffe152d35d01fe323a24d62020bf808173c1a099a",
+    "bytes": 130985,
+    "title": "Customer Protection - Limiting Liability of Customers in Unauthorised Electronic Banking Transactions (RBI/2017-18/15)",
+    "license": "Public information, (c) RBI"
+  },
+  "hf_bitext_retail_banking.parquet": {
+    "file": "hf/bitext_retail_banking.parquet",
+    "url": "https://huggingface.co/datasets/bitext/Bitext-retail-banking-llm-chatbot-training-dataset/resolve/main/bitext-retail-banking-llm-chatbot-training-dataset.parquet",
+    "fetched_at": "2026-12-07T06:04:01+00:00",
+    "sha256": "93916f0b711925c7fe9615a4ea45b4f894e70f52856545483a27f9716f3df6d3",
+    "bytes": 7871042,
+    "license": "CDLA-Sharing-1.0"
+  },
+  "hf_clinc_oos_plus_train.parquet": {
+    "file": "hf/clinc_oos_plus_train.parquet",
+    "url": "https://huggingface.co/datasets/clinc/clinc_oos/resolve/main/plus/train-00000-of-00001.parquet",
+    "fetched_at": "2026-12-07T06:04:03+00:00",
+    "sha256": "30188119cf9f86fc9db27e1c22442d091cb5cb0913c9496f945fe11e7a02a28f",
+    "bytes": 312096,
+    "license": "CC-BY-3.0"
+  },
+  "hf_clinc_oos_plus_test.parquet": {
+    "file": "hf/clinc_oos_plus_test.parquet",
+    "url": "https://huggingface.co/datasets/clinc/clinc_oos/resolve/main/plus/test-00000-of-00001.parquet",
+    "fetched_at": "2026-12-07T06:04:04+00:00",
+    "sha256": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102",
+    "bytes": 135844,
+    "license": "CC-BY-3.0"
+  },
+  "hf_banking77_test.parquet": {
+    "file": "hf/banking77_test.parquet",
+    "url": "https://huggingface.co/datasets/PolyAI/banking77/resolve/main/data/test-00000-of-00001.parquet",
+    "fetched_at": "2026-12-07T06:04:06+00:00",
+    "sha256": "1f40f777c33f0edfa6c530ff84fe2878db6490838c12d22d036f626948905341",
+    "bytes": 92409,
+    "license": "CC-BY-4.0"
+  }
+}

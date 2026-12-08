@@ -1,0 +1,155 @@
+{
+  "n": 209,
+  "results": [
+    {
+      "config": "A. MiniLM dense (original baseline)",
+      "hit@1": 0.742,
+      "hit@3": 0.89,
+      "hit@5": 0.909,
+      "mrr@10": 0.821,
+      "doc_hit@5": 0.995,
+      "latency_p50_ms": 11,
+      "latency_p95_ms": 18
+    },
+    {
+      "config": "B. bge-small dense",
+      "hit@1": 0.794,
+      "hit@3": 0.9,
+      "hit@5": 0.947,
+      "mrr@10": 0.859,
+      "doc_hit@5": 0.986,
+      "latency_p50_ms": 35,
+      "latency_p95_ms": 64
+    },
+    {
+      "config": "C. e5-small dense",
+      "hit@1": 0.823,
+      "hit@3": 0.947,
+      "hit@5": 0.962,
+      "mrr@10": 0.885,
+      "doc_hit@5": 0.99,
+      "latency_p50_ms": 26,
+      "latency_p95_ms": 33
+    },
+    {
+      "config": "D. BM25 only",
+      "hit@1": 0.603,
+      "hit@3": 0.761,
+      "hit@5": 0.818,
+      "mrr@10": 0.698,
+      "doc_hit@5": 0.967,
+      "latency_p50_ms": 2,
+      "latency_p95_ms": 4
+    },
+    {
+      "config": "E1. Hybrid bge + BM25 (RRF)",
+      "hit@1": 0.737,
+      "hit@3": 0.895,
+      "hit@5": 0.943,
+      "mrr@10": 0.821,
+      "doc_hit@5": 0.99,
+      "latency_p50_ms": 32,
+      "latency_p95_ms": 45
+    },
+    {
+      "config": "E2. Hybrid e5 + BM25 (RRF)",
+      "hit@1": 0.737,
+      "hit@3": 0.885,
+      "hit@5": 0.938,
+      "mrr@10": 0.819,
+      "doc_hit@5": 0.99,
+      "latency_p50_ms": 31,
+      "latency_p95_ms": 44
+    },
+    {
+      "config": "F1. Hybrid bge + rerank",
+      "hit@1": 0.856,
+      "hit@3": 0.952,
+      "hit@5": 0.976,
+      "mrr@10": 0.903,
+      "doc_hit@5": 0.995,
+      "latency_p50_ms": 1542,
+      "latency_p95_ms": 2129
+    },
+    {
+      "config": "F2. Hybrid e5 + rerank",
+      "hit@1": 0.852,
+      "hit@3": 0.957,
+      "hit@5": 0.976,
+      "mrr@10": 0.902,
+      "doc_hit@5": 1.0,
+      "latency_p50_ms": 1457,
+      "latency_p95_ms": 2242
+    },
+    {
+      "config": "G. Hybrid e5 + rewrite, equal RRF weights (no rerank)",
+      "hit@1": 0.589,
+      "hit@3": 0.813,
+      "hit@5": 0.866,
+      "mrr@10": 0.71,
+      "doc_hit@5": 0.986,
+      "latency_p50_ms": 46,
+      "latency_p95_ms": 66
+    },
+    {
+      "config": "H1. Hybrid bge + rewrite + rerank on rewritten question",
+      "hit@1": 0.837,
+      "hit@3": 0.933,
+      "hit@5": 0.967,
+      "mrr@10": 0.888,
+      "doc_hit@5": 0.99,
+      "latency_p50_ms": 1369,
+      "latency_p95_ms": 2096
+    },
+    {
+      "config": "H2. Hybrid e5 + rewrite + rerank on rewritten question",
+      "hit@1": 0.837,
+      "hit@3": 0.928,
+      "hit@5": 0.967,
+      "mrr@10": 0.889,
+      "doc_hit@5": 0.995,
+      "latency_p50_ms": 1768,
+      "latency_p95_ms": 2764
+    },
+    {
+      "config": "H3. Hybrid bge + rewrite (w=0.3) + rerank on customer wording (prod)",
+      "hit@1": 0.856,
+      "hit@3": 0.952,
+      "hit@5": 0.976,
+      "mrr@10": 0.906,
+      "doc_hit@5": 0.995,
+      "latency_p50_ms": 1790,
+      "latency_p95_ms": 2757
+    }
+  ],
+  "expansion_weight_sweep": [
+    {
+      "expansion_weight": 1.0,
+      "candidate_recall@20": 0.981
+    },
+    {
+      "expansion_weight": 0.5,
+      "candidate_recall@20": 0.986
+    },
+    {
+      "expansion_weight": 0.3,
+      "candidate_recall@20": 0.99
+    },
+    {
+      "expansion_weight": 0.2,
+      "candidate_recall@20": 0.986
+    },
+    {
+      "expansion_weight": 0.1,
+      "candidate_recall@20": 0.99
+    },
+    {
+      "expansion_weight": 0.0,
+      "candidate_recall@20": 0.99
+    },
+    {
+      "expansion_weight": "no rewrite",
+      "candidate_recall@20": 0.986
+    }
+  ]
+}

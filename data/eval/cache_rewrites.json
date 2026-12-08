@@ -1,0 +1,1880 @@
+{
+ "I missed cash from an ATM and it's been over 5 days, will the bank pay me daily compensation?": {
+  "standalone": "I was unable to withdraw cash from an ATM and it has been more than five days; will the bank provide daily compensation for the missed cash?",
+  "queries": [
+   "ATM cash withdrawal failure compensation",
+   "RBI ATM cash withdrawal failure compensation",
+   "ATM cash withdrawal failure daily compensation"
+  ],
+  "used_llm": true
+ },
+ "Can you tell me what exactly a Person of Indian Origin (PIO) means?": {
+  "standalone": "What does the term 'Person of Indian Origin (PIO)' mean?",
+  "queries": [
+   "definition of Person of Indian Origin PIO",
+   "PIO status eligibility criteria RBI",
+   "PIO card eligibility criteria"
+  ],
+  "used_llm": true
+ },
+ "Do all NBFCs have to be registered with the RBI now?": {
+  "standalone": "Do all non‑banking financial companies (NBFCs) have to be registered with the Reserve Bank of India now?",
+  "queries": [
+   "NBFC registration RBI requirement",
+   "RBI guidelines for NBFC registration",
+   "RBI Master Direction on NBFC registration"
+  ],
+  "used_llm": true
+ },
+ "How long is the credit card billing cycle and when does the statement come out?": {
+  "standalone": "What is the duration of a credit card billing cycle and when is the statement issued?",
+  "queries": [
+   "credit card billing cycle duration",
+   "credit card statement issuance date",
+   "credit card billing cycle RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "My OTT subscription auto‑pays via UPI from my Paytm Payments Bank account, will that still work after March?": {
+  "standalone": "Will my OTT subscription auto‑pay via UPI from my Paytm Payments Bank account still work after March?",
+  "queries": [
+   "UPI auto‑debit OTT subscription Paytm Payments Bank",
+   "UPI auto‑debit merchant subscription post March 2024 RBI guidelines",
+   "UPI auto‑pay OTT service Paytm Payments Bank March 2024"
+  ],
+  "used_llm": true
+ },
+ "What can I actually use my credit card for, like purchases or cash?": {
+  "standalone": "What are the permissible uses of a credit card, such as purchases or cash withdrawals?",
+  "queries": [
+   "credit card permissible uses RBI guidelines",
+   "cash advance from credit card RBI policy",
+   "credit card purchase and cash withdrawal regulations"
+  ],
+  "used_llm": true
+ },
+ "If I withdraw cash at a POS, what fee will I be charged?": {
+  "standalone": "What fee will I be charged if I withdraw cash at a POS?",
+  "queries": [
+   "POS cash withdrawal fee RBI guidelines",
+   "cash withdrawal fee at POS RBI",
+   "POS cash withdrawal charges"
+  ],
+  "used_llm": true
+ },
+ "When does the DICGC step in to pay me if my bank fails?": {
+  "standalone": "When does the Deposit Insurance and Credit Guarantee Corporation (DICGC) step in to pay me if my bank fails?",
+  "queries": [
+   "DICGC deposit insurance coverage timeline",
+   "bank failure deposit insurance payout process",
+   "DICGC deposit insurance claim procedure"
+  ],
+  "used_llm": true
+ },
+ "What is the Depositor Education and Awareness Fund Scheme 2014 and when did it start?": {
+  "standalone": "What is the Depositor Education and Awareness Fund Scheme 2014 and when did it start?",
+  "queries": [
+   "Depositor Education and Awareness Fund Scheme 2014 RBI",
+   "DEAF Scheme 2014 launch date",
+   "DEAF Scheme 2014 RBI circular"
+  ],
+  "used_llm": true
+ },
+ "If my tokenised card has issues or I lose my device, who do I contact?": {
+  "standalone": "Which authority or bank should I contact if my tokenised card has issues or I lose the device associated with it?",
+  "queries": [
+   "tokenised card issues contact RBI guidelines",
+   "lost device tokenised card customer support",
+   "tokenised card resolution procedure"
+  ],
+  "used_llm": true
+ },
+ "Hey, can you tell me what an e₹ wallet is and how it works on my phone?": {
+  "standalone": "What is an e₹ wallet and how does it work on my phone?",
+  "queries": [
+   "e₹ wallet definition",
+   "mobile wallet usage e₹ wallet",
+   "RBI guidelines e₹ wallet"
+  ],
+  "used_llm": true
+ },
+ "Do banks have to approve my education loan even if I live outside their usual service area?": {
+  "standalone": "Do banks have to approve my education loan even if I live outside their usual service area?",
+  "queries": [
+   "education loan approval outside service area",
+   "RBI Master Direction on education loan for NRI",
+   "RBI guidelines on education loan eligibility for non-resident Indians"
+  ],
+  "used_llm": true
+ },
+ "Besides cheques, what other ways can I transfer money electronically?": {
+  "standalone": "Besides cheques, what other ways can I transfer money electronically?",
+  "queries": [
+   "Electronic funds transfer methods RBI",
+   "NEFT RTGS PPI online banking transfer options",
+   "Electronic payment modes RBI"
+  ],
+  "used_llm": true
+ },
+ "Can deposits I make with NABARD, SIDBI, MUDRA or NHB count towards the bank's priority sector lending targets?": {
+  "standalone": "Do deposits made with NABARD, SIDBI, MUDRA, or NHB qualify as part of a bank's priority sector lending (PSL) targets under RBI regulations?",
+  "queries": [
+   "priority sector lending deposit inclusion RBI guidelines",
+   "PSL target deposit eligibility NABARD SIDBI MUDRA NHB"
+  ],
+  "used_llm": true
+ },
+ "Who exactly qualifies as a resident person in India under FEMA?": {
+  "standalone": "Who exactly qualifies as a resident person in India under FEMA?",
+  "queries": [
+   "resident person definition FEMA",
+   "resident person under FEMA criteria",
+   "FEMA resident person eligibility"
+  ],
+  "used_llm": true
+ },
+ "What types of deposits does the Gold Monetisation Scheme offer, their lock‑in periods and interest rates?": {
+  "standalone": "What types of deposits does the Gold Monetisation Scheme offer, what are their lock‑in periods, and what are the interest rates?",
+  "queries": [
+   "Gold Monetisation Scheme deposit types lock‑in period interest rate",
+   "RBI Gold Monetisation Scheme deposit categories interest rates",
+   "Gold Monetisation Scheme lock‑in period and interest rates"
+  ],
+  "used_llm": true
+ },
+ "What documents will the bank ask for when I apply for a housing loan?": {
+  "standalone": "When applying for a housing loan, what documents does the bank require?",
+  "queries": [
+   "documents required for housing loan application",
+   "mortgage loan documentation requirements RBI guidelines",
+   "housing loan application documents formal terminology"
+  ],
+  "used_llm": true
+ },
+ "What material is used to make Indian banknote paper?": {
+  "standalone": "What material is used to make Indian banknote paper?",
+  "queries": [
+   "RBI banknote paper composition",
+   "RBI banknote paper manufacturing process",
+   "RBI banknote paper material specifications"
+  ],
+  "used_llm": true
+ },
+ "How much do I have to pay as charges for sending money under the Indo‑Nepal remittance facility?": {
+  "standalone": "What are the charges applicable for sending money under the Indo‑NePAL remittance facility?",
+  "queries": [
+   "Indo‑NePAL remittance facility charges",
+   "Indo‑NePAL remittance fee schedule",
+   "Indo‑NePAL remittance fee structure"
+  ],
+  "used_llm": true
+ },
+ "Hey, can you tell me what qualifies a business as an MSME in India?": {
+  "standalone": "What criteria does the RBI use to classify a business as an MSME in India?",
+  "queries": [
+   "MSME definition RBI",
+   "MSME eligibility criteria India",
+   "MSME classification thresholds capital turnover"
+  ],
+  "used_llm": true
+ },
+ "Do cultural groups like dance troupes need RBI or government approval before touring abroad?": {
+  "standalone": "Do cultural groups such as dance troupes require approval from the Reserve Bank of India or other government authorities before touring abroad?",
+  "queries": [
+   "RBI foreign exchange regulations for cultural delegations",
+   "RBI foreign exchange compliance for Indian artists touring abroad",
+   "RBI guidelines on foreign travel of cultural groups"
+  ],
+  "used_llm": true
+ },
+ "How do I work out the Net Owned Funds (NOF) for my company?": {
+  "standalone": "How do I calculate the Net Owned Funds (NOF) for my company?",
+  "queries": [
+   "Net Owned Funds calculation RBI",
+   "NOF definition RBI Master Direction",
+   "Net Owned Funds formula RBI"
+  ],
+  "used_llm": true
+ },
+ "Are there any special NEFT codes I must use for FCRA related transfers?": {
+  "standalone": "For transfers related to the Foreign Contribution (Regulation) Act (FCRA), are there any special NEFT codes that must be used?",
+  "queries": [
+   "NEFT code FCRA transfer",
+   "FCRA related NEFT transfer code",
+   "NEFT for FCRA transactions RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Can RBI inspect foreign entities it authorised even if they operate outside India?": {
+  "standalone": "Can the Reserve Bank of India inspect foreign entities that it has authorized even if they operate outside India?",
+  "queries": [
+   "RBI supervisory authority foreign banks operating outside India",
+   "RBI inspection powers foreign entities authorized under RBI guidelines",
+   "RBI jurisdiction over foreign entities operating abroad"
+  ],
+  "used_llm": true
+ },
+ "When will my pension get credited to my account by the bank?": {
+  "standalone": "When will my pension get credited to my account by the bank?",
+  "queries": [
+   "pension disbursement schedule",
+   "pension credit to bank account",
+   "pension payment processing time"
+  ],
+  "used_llm": true
+ },
+ "Do I have to register for SMS alerts to use my prepaid payment instrument?": {
+  "standalone": "Is registration for SMS alerts mandatory to use a prepaid payment instrument?",
+  "queries": [
+   "mandatory SMS alerts registration prepaid payment instrument",
+   "RBI guidelines prepaid payment instrument SMS alerts requirement",
+   "prepaid payment instrument SMS alert policy"
+  ],
+  "used_llm": true
+ },
+ "Who is exempt from the rule that stops residents from buying property abroad?": {
+  "standalone": "Which persons are exempt from the RBI rule that prohibits residents from purchasing property abroad?",
+  "queries": [
+   "RBI foreign property purchase restrictions residents exemption",
+   "RBI guidelines on foreign property purchase by residents exemption",
+   "Foreign Property Purchase Restrictions for Residents RBI exemption"
+  ],
+  "used_llm": true
+ },
+ "What does the abbreviation RTGS actually stand for?": {
+  "standalone": "What does the abbreviation RTGS actually stand for?",
+  "queries": [
+   "RTGS Real Time Gross Settlement",
+   "RTGS definition RBI",
+   "RTGS abbreviation meaning"
+  ],
+  "used_llm": true
+ },
+ "Which assets can be remitted abroad and who is allowed to do it?": {
+  "standalone": "Which assets are eligible for remittance abroad under RBI regulations and who is authorized to carry out such remittances?",
+  "queries": [
+   "eligible assets for remittance abroad RBI",
+   "authorized remittance of assets abroad RBI",
+   "RBI Master Direction on remittance of assets abroad"
+  ],
+  "used_llm": true
+ },
+ "What approvals do I need as an Indian agent to operate under the MTSS scheme?": {
+  "standalone": "What approvals are required for an Indian agent to operate under the RBI Multi-Transaction System Scheme (MTSS)?",
+  "queries": [
+   "RBI Multi-Transaction System Scheme agent approval requirements",
+   "RBI MTSS scheme registration and licensing for agents",
+   "RBI MTSS scheme agent licensing and compliance guidelines"
+  ],
+  "used_llm": true
+ },
+ "If the RBI Ombudsman’s award isn’t followed or is delayed, what can I do?": {
+  "standalone": "What recourse do I have if the RBI Ombudsman’s award is not implemented or is delayed?",
+  "queries": [
+   "RBI Integrated Ombudsman Scheme complaint escalation",
+   "RBI Ombudsman award enforcement procedures",
+   "RBI Ombudsman award not complied with remedies"
+  ],
+  "used_llm": true
+ },
+ "Do I have to use a purpose code for a Special Non‑Resident Rupee account and who files the FETERS report?": {
+  "standalone": "Is a purpose code required for a Special Non‑Resident Rupee (SNRR) account, and which entity is responsible for filing the FETRS report?",
+  "queries": [
+   "purpose code requirement Special Non-Resident Rupee account",
+   "FETRS report filing authority",
+   "Special Non-Resident Rupee account purpose code RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Can TReDS handle reverse factoring transactions?": {
+  "standalone": "Does the TReDS platform support reverse factoring transactions?",
+  "queries": [
+   "TReDS reverse factoring transaction",
+   "TReDS platform reverse factoring",
+   "trade receivables reverse factoring TReDS"
+  ],
+  "used_llm": true
+ },
+ "Are all banks on the UDGAM portal and what share of unclaimed deposits do they cover?": {
+  "standalone": "Do all banks participate in the UDGAM portal, and what proportion of unclaimed deposits are covered by it?",
+  "queries": [
+   "UDGAM portal bank participation",
+   "unclaimed deposits coverage UDGAM DEA Fund share"
+  ],
+  "used_llm": true
+ },
+ "Which apps or platforms let me send and receive money from India to Singapore via UPI‑PayNow?": {
+  "standalone": "Which apps or platforms allow me to send and receive money from India to Singapore via UPI‑PayNow?",
+  "queries": [
+   "UPI PayNow cross‑border remittance India Singapore",
+   "UPI PayNow foreign exchange transfer India Singapore",
+   "UPI PayNow international remittance India Singapore"
+  ],
+  "used_llm": true
+ },
+ "Are there any extra steps banks should follow for collecting US‑dollar cheques?": {
+  "standalone": "What additional procedures must banks follow when collecting US‑dollar cheques?",
+  "queries": [
+   "foreign currency cheque collection procedures RBI",
+   "US dollar cheque collection RBI guidelines",
+   "foreign currency cheque processing RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "What if I need more than ₹20,000 in cash for my business after the ₹2000 notes are withdrawn?": {
+  "standalone": "What options are available for a business that requires more than ₹20,000 in cash after the withdrawal of ₹2000 notes?",
+  "queries": [
+   "RBI cash withdrawal limit for businesses",
+   "RBI cash withdrawal limit for businesses after ₹2000 note withdrawal",
+   "RBI cash withdrawal limit for businesses exceeding ₹20,000"
+  ],
+  "used_llm": true
+ },
+ "Why did the RBI allow non‑bank firms to set up white‑label ATMs?": {
+  "standalone": "Why did the Reserve Bank of India allow non‑bank firms to set up white‑label ATMs?",
+  "queries": [
+   "RBI white‑label ATM policy",
+   "RBI guidelines non‑bank ATM operators",
+   "RBI white‑label ATM regulatory framework"
+  ],
+  "used_llm": true
+ },
+ "Can a person or company from Bangladesh or Pakistan open an account in India?": {
+  "standalone": "Can a person or company from Bangladesh or Pakistan open a bank account in India?",
+  "queries": [
+   "RBI Master Direction on opening accounts by foreign nationals",
+   "RBI Circular on foreign currency accounts for non‑resident persons",
+   "RBI guidelines on banking services for foreign nationals from Bangladesh and Pakistan"
+  ],
+  "used_llm": true
+ },
+ "Can an NBFC infrastructure finance company invest in or lend to an InvIT or other trust funds?": {
+  "standalone": "Can a non‑bank financial company (NBFC) that is an infrastructure finance company invest in or lend to an infrastructure investment trust (InvIT) or other trust funds under RBI regulations?",
+  "queries": [
+   "NBFC infrastructure finance company investment in InvIT RBI guidelines",
+   "NBFC lending to trust funds RBI regulations",
+   "RBI policy on NBFCs investing in infrastructure trusts"
+  ],
+  "used_llm": true
+ },
+ "How do I go about applying for a personal loan, online or at a branch?": {
+  "standalone": "How do I apply for a personal loan either online or at a bank branch?",
+  "queries": [
+   "personal loan application procedure RBI guidelines",
+   "online personal loan application RBI Master Direction",
+   "branch based personal loan application RBI"
+  ],
+  "used_llm": true
+ },
+ "I have a cashback pending in my Paytm Payments Bank wallet – will I still get it after March 15, 2024?": {
+  "standalone": "Will I receive the pending cashback in my Paytm Payments Bank wallet after March 15, 2024?",
+  "queries": [
+   "Paytm Payments Bank cashback scheme terms",
+   "Paytm Payments Bank pending cashback after March 15 2024",
+   "Paytm Payments Bank promotional cashback eligibility deadline"
+  ],
+  "used_llm": true
+ },
+ "What’s the difference between magnetic stripe cards, EMV chip‑&‑PIN cards and contactless NFC cards?": {
+  "standalone": "What are the differences between magnetic stripe cards, EMV chip‑and‑PIN cards, and contactless NFC cards in terms of technology, security features, and usage scenarios?",
+  "queries": [
+   "magnetic stripe card security features",
+   "EMV chip and PIN card benefits and usage",
+   "contactless NFC card technology and transaction limits"
+  ],
+  "used_llm": true
+ },
+ "Do I need to buy something from a merchant to use the cash‑withdrawal at POS facility?": {
+  "standalone": "Do I need to purchase from a merchant in order to use the cash‑withdrawal at POS facility?",
+  "queries": [
+   "cash withdrawal at POS facility RBI guidelines",
+   "POS cash withdrawal eligibility RBI circular",
+   "cash withdrawal at POS merchant transaction requirement"
+  ],
+  "used_llm": true
+ },
+ "Can any bank opt out of the DICGC deposit insurance coverage?": {
+  "standalone": "Is it possible for a bank to opt out of the DICGC deposit insurance coverage?",
+  "queries": [
+   "bank opt out DICGC deposit insurance",
+   "RBI directive DICGC coverage opt out",
+   "bank exemption DICGC deposit insurance"
+  ],
+  "used_llm": true
+ },
+ "What types of amounts get credited to the Depositor Education and Awareness Fund?": {
+  "standalone": "What types of amounts get credited to the Depositor Education and Awareness Fund?",
+  "queries": [
+   "Depositor Education and Awareness Fund credit amounts",
+   "DEAF credit sources RBI",
+   "Depositor Education and Awareness Fund contributions"
+  ],
+  "used_llm": true
+ },
+ "Is there a limit on how many cards I can get tokenised for device‑based tokenisation?": {
+  "standalone": "Is there a limit on how many cards I can get tokenised for device‑based tokenisation?",
+  "queries": [
+   "device based tokenisation card limit RBI guidelines",
+   "card tokenisation device limit RBI circular",
+   "RBI device based tokenisation policy"
+  ],
+  "used_llm": true
+ },
+ "How is the digital rupee (e₹) different from UPI?": {
+  "standalone": "How is the digital rupee (e₹) different from UPI?",
+  "queries": [
+   "digital rupee e₹ definition RBI",
+   "UPI vs digital rupee RBI guidelines",
+   "e₹ transaction mechanism vs UPI RBI"
+  ],
+  "used_llm": true
+ },
+ "What RBI guidelines apply to education loans?": {
+  "standalone": "Which RBI guidelines apply to education loans?",
+  "queries": [
+   "RBI guidelines education loans",
+   "RBI Master Direction on education loans",
+   "RBI circular on education loan interest rates"
+  ],
+  "used_llm": true
+ },
+ "I still have a complaint about a cheque not cleared, what should I do next?": {
+  "standalone": "What steps should I take next regarding my complaint about a cheque that has not cleared?",
+  "queries": [
+   "cheque not cleared complaint RBI",
+   "cheque dishonour resolution procedure",
+   "RBI cheque clearing guidelines"
+  ],
+  "used_llm": true
+ },
+ "Does the net PSLC position count only when checking the underlying asset?": {
+  "standalone": "Does the net PSLC position count only when checking the underlying asset?",
+  "queries": [
+   "net PSLC position calculation RBI",
+   "underlying asset PSLC position definition",
+   "PSLC position RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "Can you tell me what a foreign currency account actually is?": {
+  "standalone": "What is a foreign currency account as defined by the Reserve Bank of India?",
+  "queries": [
+   "foreign currency account definition RBI",
+   "foreign currency account eligibility RBI guidelines",
+   "foreign currency account features RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "Is it possible to get a rupee loan using my GMS deposit certificate as collateral?": {
+  "standalone": "Can I obtain a rupee loan using my GMS deposit certificate as collateral?",
+  "queries": [
+   "GMS deposit certificate collateral rupee loan",
+   "RBI collateral guidelines for rupee loans",
+   "RBI Master Direction on collateral for loans"
+  ],
+  "used_llm": true
+ },
+ "How does changing the loan tenure affect my EMI and overall cost?": {
+  "standalone": "How does changing the loan tenure affect my EMI and overall cost?",
+  "queries": [
+   "loan tenure impact on EMI calculation",
+   "effect of loan tenure on total interest payable",
+   "loan tenure adjustment impact on amortization schedule"
+  ],
+  "used_llm": true
+ },
+ "Are coins accepted as legal tender for all types of transactions?": {
+  "standalone": "Are coins accepted as legal tender for all types of transactions in India according to RBI regulations?",
+  "queries": [
+   "coins legal tender RBI guidelines",
+   "coin usage in transactions RBI policy",
+   "coin acceptance in banking transactions RBI"
+  ],
+  "used_llm": true
+ },
+ "Do bilateral agreements between Indian and Nepali banks fall under the INRF scheme?": {
+  "standalone": "Do bilateral agreements between Indian and Nepali banks fall under the Indian National Reserve Fund (INRF) scheme?",
+  "queries": [
+   "INRF scheme bilateral agreements Indian Nepali banks",
+   "INRF scheme cross-border banking agreements",
+   "INRF scheme foreign bank agreements India Nepal"
+  ],
+  "used_llm": true
+ },
+ "What do I need to fulfill as a remitter under the Liberalised Remittance Scheme?": {
+  "standalone": "What documents and procedures must a remitter comply with under the Liberalised Remittance Scheme?",
+  "queries": [
+   "Liberalised Remittance Scheme remitter compliance documents",
+   "Liberalised Remittance Scheme remitter KYC requirements",
+   "Liberalised Remittance Scheme remitter declaration form RBI"
+  ],
+  "used_llm": true
+ },
+ "What are the RBI's rules for the One Time Settlement scheme for MSE NPA resolution?": {
+  "standalone": "What are the RBI's rules for the One Time Settlement scheme for MSE NPA resolution?",
+  "queries": [
+   "RBI One Time Settlement scheme MSE NPA resolution guidelines",
+   "RBI MSE NPA resolution One Time Settlement scheme rules",
+   "RBI One Time Settlement scheme for Micro Small Medium Enterprises NPA resolution"
+  ],
+  "used_llm": true
+ },
+ "How much Indian cash can I bring back into India when I return from abroad?": {
+  "standalone": "How much Indian cash can I bring back into India when I return from abroad?",
+  "queries": [
+   "Foreign currency cash import limit India",
+   "Indian currency cash import duty RBI",
+   "RBI foreign exchange regulations cash import"
+  ],
+  "used_llm": true
+ },
+ "Why does the RBI allow FFMCs to operate in India?": {
+  "standalone": "Why does the Reserve Bank of India allow foreign financial market intermediaries (FFMCs) to operate in India?",
+  "queries": [
+   "RBI policy on foreign financial market intermediaries",
+   "RBI guidelines for FFMCs operating in India",
+   "RBI foreign financial market intermediaries regulatory framework"
+  ],
+  "used_llm": true
+ },
+ "What are the benefits of using NEFT for money transfers?": {
+  "standalone": "What are the benefits of using NEFT for money transfers?",
+  "queries": [
+   "NEFT transfer benefits",
+   "NEFT advantages for remittance",
+   "NEFT features and benefits"
+  ],
+  "used_llm": true
+ },
+ "Can a foreign Financial Market Infrastructure set up a payment system in India?": {
+  "standalone": "Is it permissible for a foreign financial market infrastructure to establish a payment system in India?",
+  "queries": [
+   "foreign financial market infrastructure payment system India",
+   "RBI guidelines foreign FMI payment system establishment India",
+   "RBI Master Direction payment system foreign entity India"
+  ],
+  "used_llm": true
+ },
+ "Do banks have to give me a receipt when I hand over my life certificate for pension?": {
+  "standalone": "Do banks have to provide a receipt when a customer submits a life certificate for pension disbursement?",
+  "queries": [
+   "receipt issuance upon life certificate submission for pension",
+   "bank receipt for life certificate pension",
+   "RBI guidelines on life certificate receipt requirement"
+  ],
+  "used_llm": true
+ },
+ "Is there a limit on how much cash or online I can load onto a prepaid payment instrument?": {
+  "standalone": "Is there a limit on how much cash or online I can load onto a prepaid payment instrument?",
+  "queries": [
+   "RBI Master Direction on Prepaid Payment Instruments load limit",
+   "maximum load limit for prepaid payment instruments cash and online",
+   "prepaid payment instrument cash load limit RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Can I keep owning a property abroad that I bought when I was an NRI?": {
+  "standalone": "Is it permissible for an NRI to retain ownership of a foreign property that was purchased while holding NRI status?",
+  "queries": [
+   "NRI foreign property ownership restrictions",
+   "RBI guidelines on NRI foreign property acquisition",
+   "RBI NRI foreign property holding policy"
+  ],
+  "used_llm": true
+ },
+ "What details do I need to give the bank to send money via RTGS?": {
+  "standalone": "When initiating an RTGS transfer, what details must I provide to the bank?",
+  "queries": [
+   "RTGS transfer beneficiary details",
+   "RTGS transfer instructions RBI",
+   "RTGS transfer requirements"
+  ],
+  "used_llm": true
+ },
+ "When do I need RBI’s prior approval for sending assets abroad?": {
+  "standalone": "When do I need RBI’s prior approval for sending assets abroad?",
+  "queries": [
+   "RBI prior approval for sending assets abroad",
+   "RBI foreign exchange regulations asset transfer abroad",
+   "RBI approval for remittance of assets abroad"
+  ],
+  "used_llm": true
+ },
+ "What RBI permission is needed for a bank to enter a Rupee Drawing Arrangement with a non‑resident exchange house?": {
+  "standalone": "What RBI permission is required for a bank to enter into a Rupee Drawing Arrangement with a non‑resident exchange house?",
+  "queries": [
+   "Rupee Drawing Arrangement RBI permission",
+   "Rupee Drawing Arrangement non-resident exchange house RBI guidelines",
+   "Rupee Drawing Arrangement RBI approval non-resident exchange house"
+  ],
+  "used_llm": true
+ },
+ "How long do I have to file an appeal after receiving the RBI ombudsman’s award?": {
+  "standalone": "After receiving the RBI Ombudsman’s award, what is the time limit to file an appeal?",
+  "queries": [
+   "RBI Integrated Ombudsman Scheme appeal period",
+   "time limit to file appeal after RBI Ombudsman award",
+   "RBI Ombudsman award appeal deadline"
+  ],
+  "used_llm": true
+ },
+ "Do I need to follow ACU guidelines when sending money to ACU countries?": {
+  "standalone": "Do I need to follow ACU guidelines when sending money to ACU countries?",
+  "queries": [
+   "RBI guidelines for ACU countries",
+   "Foreign exchange regulations ACU",
+   "RBI Master Direction ACU"
+  ],
+  "used_llm": true
+ },
+ "Who creates the settlement file in TReDS and what does it contain?": {
+  "standalone": "Who creates the settlement file in TReDS and what does it contain?",
+  "queries": [
+   "TReDS settlement file creation entity",
+   "TReDS settlement file contents",
+   "TReDS settlement file definition"
+  ],
+  "used_llm": true
+ },
+ "What details do I need to enter to search unclaimed deposits for a person or a company on UDGAM?": {
+  "standalone": "What details do I need to enter to search unclaimed deposits for a person or a company on UDGAM?",
+  "queries": [
+   "UDGAM unclaimed deposits search details",
+   "unclaimed deposits UDGAM DEA Fund search parameters",
+   "UDGAM unclaimed deposit search requirements"
+  ],
+  "used_llm": true
+ },
+ "Which Indian banks can I use to send money via the UPI‑PayNow link?": {
+  "standalone": "Which Indian banks can I use to send money via the UPI‑PayNow link?",
+  "queries": [
+   "UPI PayNow link supported banks",
+   "UPI PayNow link supported banks list",
+   "UPI PayNow link supported banks RBI"
+  ],
+  "used_llm": true
+ },
+ "Can I pick the collection method for my USD cheque?": {
+  "standalone": "Is it possible for me to choose the collection method for my USD cheque?",
+  "queries": [
+   "USD cheque collection method",
+   "foreign currency cheque collection procedure",
+   "cheque collection options RBI"
+  ],
+  "used_llm": true
+ },
+ "Are there special deposit or exchange facilities for seniors or differently‑abled people for ₹2000 notes?": {
+  "standalone": "Are there special deposit or exchange facilities for seniors or differently‑abled people for ₹2000 notes?",
+  "queries": [
+   "special deposit facilities for senior citizens RBI",
+   "special deposit facilities for persons with disabilities RBI",
+   "₹2000 note exchange facility RBI"
+  ],
+  "used_llm": true
+ },
+ "What exactly is a PIN for my ATM card?": {
+  "standalone": "What exactly is a PIN for my ATM card?",
+  "queries": [
+   "ATM card Personal Identification Number definition",
+   "ATM card PIN usage RBI guidelines",
+   "ATM card PIN purpose and security"
+  ],
+  "used_llm": true
+ },
+ "Can a multilateral organisation open a deposit account in India?": {
+  "standalone": "Can a multilateral organization open a deposit account in India under RBI regulations?",
+  "queries": [
+   "RBI deposit account multilateral organization guidelines",
+   "RBI foreign exchange regulations multilateral institution deposit account",
+   "RBI foreign bank deposit account multilateral organization"
+  ],
+  "used_llm": true
+ },
+ "Does the RBI’s micro‑finance exemption for Not‑for‑Profit firms apply to other NBFI activities?": {
+  "standalone": "Does the RBI's micro‑finance exemption for Not‑for‑Profit firms extend to other non‑bank financial institution activities?",
+  "queries": [
+   "micro‑finance exemption Not‑for‑Profit firms RBI",
+   "RBI micro‑finance exemption scope NBFI activities",
+   "RBI Master Direction micro‑finance exemption NBFI"
+  ],
+  "used_llm": true
+ },
+ "What’s the minimum balance I need to keep in a savings account?": {
+  "standalone": "What is the minimum balance required to maintain in a savings account?",
+  "queries": [
+   "RBI minimum balance requirement for savings account",
+   "RBI Master Direction on minimum balance for savings account",
+   "RBI circular on minimum balance maintenance for savings account"
+  ],
+  "used_llm": true
+ },
+ "I use Paytm QR, soundbox or POS linked to Paytm Payments Bank for my shop—can I keep using it after March 15, 2024?": {
+  "standalone": "Can I continue using Paytm QR, soundbox or POS linked to Paytm Payments Bank for my shop after March 15, 2024?",
+  "queries": [
+   "Paytm Payments Bank service discontinuation March 15 2024",
+   "RBI directive Paytm Payments Bank closure date",
+   "Paytm QR service termination RBI notice"
+  ],
+  "used_llm": true
+ },
+ "What can I actually do with my debit card – like cash withdrawals or online shopping?": {
+  "standalone": "What can I do with my debit card, such as cash withdrawals or online shopping?",
+  "queries": [
+   "debit card cash withdrawal limits",
+   "debit card online transaction authorization",
+   "debit card usage RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "If I withdraw cash at a POS terminal, will I get a receipt for that transaction?": {
+  "standalone": "Will a receipt be issued for a cash withdrawal performed at a POS terminal?",
+  "queries": [
+   "cash withdrawal POS terminal receipt RBI guidelines",
+   "receipt issuance for POS cash withdrawal",
+   "RBI policy on POS cash withdrawal receipts"
+  ],
+  "used_llm": true
+ },
+ "When a bank fails, does DICGC pay depositors directly or go through someone else?": {
+  "standalone": "In the event of a bank failure, does the Deposit Insurance and Credit Guarantee Corporation (DICGC) pay depositors directly or does it go through another entity?",
+  "queries": [
+   "DICGC deposit insurance claim process",
+   "DICGC deposit insurance payout mechanism",
+   "DICGC deposit insurance claim settlement bank failure"
+  ],
+  "used_llm": true
+ },
+ "Is the interest earned on the amounts mentioned in question 2 also transferred to the DEA Fund?": {
+  "standalone": "Is the interest earned on the amounts mentioned in question 2 also transferred to the unclaimed deposits UDGAM DEA Fund?",
+  "queries": [
+   "interest on unclaimed deposits UDGAM DEA Fund",
+   "transfer of interest to DEA Fund RBI guidelines",
+   "unclaimed deposits interest allocation RBI"
+  ],
+  "used_llm": true
+ },
+ "What kind of devices or scenarios are allowed for tokenisation of card payments?": {
+  "standalone": "What devices or scenarios are permitted for tokenisation of card payments under RBI guidelines?",
+  "queries": [
+   "RBI guidelines on tokenisation of card payments devices",
+   "tokenisation of card payments compliance requirements",
+   "card payment tokenisation device specifications"
+  ],
+  "used_llm": true
+ },
+ "Who should I contact if I have a dispute or need support for my e₹ wallet?": {
+  "standalone": "Which authority or department should I contact for dispute resolution or support regarding my e₹ wallet?",
+  "queries": [
+   "RBI e₹ wallet dispute resolution",
+   "RBI e₹ wallet customer support",
+   "RBI e₹ wallet complaint handling"
+  ],
+  "used_llm": true
+ },
+ "How can I lodge a complaint if I face issues with my education loan from the bank?": {
+  "standalone": "How can I lodge a complaint if I face issues with my education loan from the bank?",
+  "queries": [
+   "RBI Integrated Ombudsman Scheme complaint education loan",
+   "RBI Master Direction on education loan grievance procedure",
+   "RBI guidelines on loan servicing education loan"
+  ],
+  "used_llm": true
+ },
+ "Are cheques that aren't CTS-2010 standard still valid for clearing?": {
+  "standalone": "Are cheques that do not conform to the CTS-2010 standard still valid for clearing?",
+  "queries": [
+   "CTS-2010 cheque validity",
+   "non-CTS-2010 cheque clearing",
+   "RBI cheque clearing guidelines 2010"
+  ],
+  "used_llm": true
+ },
+ "In a back‑to‑back loan setup, does the NBFC open the loan first and then the bank, or do both open accounts simultaneously?": {
+  "standalone": "In a back‑to‑back loan arrangement, does the non‑bank financial company (NBFC) open the loan account first and then the bank, or are both loan accounts opened simultaneously?",
+  "queries": [
+   "NBFC loan account opening sequence",
+   "bank loan account opening timing",
+   "simultaneous loan account opening NBFC bank"
+  ],
+  "used_llm": true
+ },
+ "When can I, as an Indian resident, open a foreign currency account with a bank abroad?": {
+  "standalone": "When can an Indian resident open a foreign currency account with a bank abroad?",
+  "queries": [
+   "RBI foreign currency account eligibility Indian resident",
+   "Foreign Currency Account (FCA) opening guidelines for Indian residents abroad",
+   "RBI foreign currency account Indian resident requirements"
+  ],
+  "used_llm": true
+ },
+ "Do I need to finish KYC for a customer before they can deposit gold under the GMS?": {
+  "standalone": "Do I need to finish KYC for a customer before they can deposit gold under the GMS?",
+  "queries": [
+   "Gold Management System KYC requirement",
+   "GMS customer identification process",
+   "RBI Gold Management System deposit KYC compliance"
+  ],
+  "used_llm": true
+ },
+ "If I have a complaint about my housing loan, how do I lodge a grievance?": {
+  "standalone": "How can I lodge a grievance regarding my housing loan?",
+  "queries": [
+   "RBI Integrated Ombudsman Scheme complaint housing loan",
+   "RBI grievance redressal procedure for housing loan",
+   "RBI complaint lodging process for home loan"
+  ],
+  "used_llm": true
+ },
+ "Why does the one‑rupee note count as a liability of the Indian government?": {
+  "standalone": "Why does the one‑rupee note count as a liability of the Indian government?",
+  "queries": [
+   "currency note liability Indian government",
+   "government liability currency issuance RBI",
+   "one rupee note liability government"
+  ],
+  "used_llm": true
+ },
+ "What is the Indo‑Nepal Remittance Facility Scheme under the NEFT system?": {
+  "standalone": "What is the Indo‑Nepa Remittance Facility Scheme under the NEFT system?",
+  "queries": [
+   "Indo‑Nepa Remittance Facility Scheme NEFT",
+   "NEFT Indo‑Nepa Remittance Facility Scheme RBI guidelines",
+   "Indo‑Nepa Remittance Facility Scheme RBI circular"
+  ],
+  "used_llm": true
+ },
+ "Are there any limits on how often I can send money abroad under the LRS?": {
+  "standalone": "Under the Liberalised Remittance Scheme (LRS), are there any limits on how often I can send money abroad?",
+  "queries": [
+   "Liberalised Remittance Scheme frequency limit",
+   "LRS transfer frequency restrictions",
+   "LRS annual limit and frequency RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "What RBI guidelines apply when banks lend to MSMEs?": {
+  "standalone": "Which RBI guidelines apply to banks when lending to Micro, Small and Medium Enterprises (MSMEs)?",
+  "queries": [
+   "RBI MSME Credit Policy 2024",
+   "RBI MSME lending guidelines",
+   "RBI MSME credit policy 2023"
+  ],
+  "used_llm": true
+ },
+ "Can I, as an Indian resident, hold assets like property or securities outside India?": {
+  "standalone": "Can I, as an Indian resident, hold assets like property or securities outside India?",
+  "queries": [
+   "Foreign assets holding by Indian residents",
+   "Foreign property ownership by Indian residents",
+   "Foreign securities holding by Indian residents"
+  ],
+  "used_llm": true
+ },
+ "What’s the aim of the scheme that lets banks appoint franchisees for restricted money‑changing?": {
+  "standalone": "What is the aim of the scheme that allows banks to appoint franchisees for restricted money‑changing?",
+  "queries": [
+   "RBI restricted money‑changing franchise scheme purpose",
+   "RBI directive on franchisee scheme for money‑changing banks objective",
+   "RBI restricted money‑changing franchise scheme aim"
+  ],
+  "used_llm": true
+ },
+ "How can I check the status of a NEFT transaction I initiated?": {
+  "standalone": "How can I check the status of a NEFT transaction I initiated?",
+  "queries": [
+   "NEFT transaction status inquiry",
+   "NEFT transaction status RBI guidelines",
+   "NEFT transaction status reporting procedure"
+  ],
+  "used_llm": true
+ },
+ "Hey, can you tell me what counts as a “payment system” under the Payment and Settlement Systems Act, 2007?": {
+  "standalone": "What activities or entities are defined as a \"payment system\" under the Payment and Settlement Systems Act, 2007?",
+  "queries": [
+   "payment system definition Payment and Settlement Systems Act 2007",
+   "payment system scope RBI Payment System Regulation 2007",
+   "payment system activities under Payment and Settlement Systems Act"
+  ],
+  "used_llm": true
+ },
+ "If my spouse is left after I pass away, can the family pension stay in our joint account?": {
+  "standalone": "After my death, can the family pension remain in our joint account if my spouse is left?",
+  "queries": [
+   "family pension joint account RBI guidelines",
+   "deceased account holder family pension account maintenance",
+   "RBI family pension account after death"
+  ],
+  "used_llm": true
+ },
+ "In what ways can a prepaid payment instrument be issued – like cards or wallets?": {
+  "standalone": "How can a prepaid payment instrument be issued, for example as a card or a wallet?",
+  "queries": [
+   "prepaid payment instrument issuance modes card wallet RBI guidelines",
+   "prepaid payment instrument issuance card wallet RBI Master Direction",
+   "prepaid payment instrument issuance methods card wallet"
+  ],
+  "used_llm": true
+ },
+ "How can I, as an Indian resident, buy immovable property abroad?": {
+  "standalone": "How can I, as an Indian resident, buy immovable property abroad?",
+  "queries": [
+   "Foreign property purchase by Indian resident under RBI guidelines",
+   "RBI Foreign Exchange Management Act (FEMA) foreign property acquisition procedures",
+   "RBI guidelines for purchase of immovable property abroad"
+  ],
+  "used_llm": true
+ },
+ "Where can I find the IFSC code for a particular bank branch?": {
+  "standalone": "Where can I find the IFSC code for a particular bank branch?",
+  "queries": [
+   "IFSC code lookup bank branch",
+   "retrieve IFSC code RBI guidelines",
+   "IFSC code directory RBI"
+  ],
+  "used_llm": true
+ },
+ "What tax rules apply when I remit assets out of India?": {
+  "standalone": "I am planning to remit assets out of India; what tax rules apply to such remittances?",
+  "queries": [
+   "Indian tax on remittance of assets under Income Tax Act capital gains provisions",
+   "RBI foreign exchange regulations on asset remittance and tax implications",
+   "Tax on remittance of assets abroad under Section 115A and Foreign Exchange Management Act"
+  ],
+  "used_llm": true
+ },
+ "Is it possible to give cash to the beneficiary under the Rupee Drawing Arrangement?": {
+  "standalone": "Can cash be given to the beneficiary under the Rupee Drawing Arrangement?",
+  "queries": [
+   "Rupee Drawing Arrangement cash disbursement beneficiary",
+   "Rupee Drawing Arrangement cash payment to beneficiary",
+   "Rupee Drawing Arrangement cash transfer beneficiary"
+  ],
+  "used_llm": true
+ },
+ "How does the Appellate Authority handle an appeal under the RBI Integrated Ombudsman Scheme?": {
+  "standalone": "What is the procedure followed by the Appellate Authority when handling an appeal under the RBI Integrated Ombudsman Scheme?",
+  "queries": [
+   "RBI Integrated Ombudsman Scheme Appellate Authority procedure",
+   "RBI Integrated Ombudsman Scheme appeal handling guidelines",
+   "RBI Integrated Ombudsman Scheme appellate authority guidelines"
+  ],
+  "used_llm": true
+ },
+ "What steps should be followed for transactions using a Special Non-Resident Rupee account?": {
+  "standalone": "What steps should be followed for transactions using a Special Non-Resident Rupee account?",
+  "queries": [
+   "Special Non-Resident Rupee (SNRR) account transaction procedure",
+   "RBI guidelines for SNRR account transactions",
+   "SNRR account transaction steps and compliance"
+  ],
+  "used_llm": true
+ },
+ "Who’s allowed to act as a financier in the Trade Receivables Discounting System?": {
+  "standalone": "Who is allowed to act as a financier in the Trade Receivables Discounting System?",
+  "queries": [
+   "eligible financiers Trade Receivables Discounting System",
+   "RBI guidelines Trade Receivables Discounting System financier eligibility",
+   "Trade Receivables Discounting System authorised financiers"
+  ],
+  "used_llm": true
+ },
+ "Hey, what kinds of unclaimed deposits can I search for on the UDGAM portal?": {
+  "standalone": "What kinds of unclaimed deposits can I search for on the UDGAM portal?",
+  "queries": [
+   "unclaimed deposits UDGAM portal",
+   "UDGAM unclaimed deposit types",
+   "unclaimed deposits UDGAM DEA Fund"
+  ],
+  "used_llm": true
+ },
+ "Can I get money into my account from any bank even if my UPI ID is with a different bank?": {
+  "standalone": "Can I receive money into my account from any bank even if my UPI ID is registered with a different bank?",
+  "queries": [
+   "UPI inter-bank transfer eligibility",
+   "UPI ID registered with different bank receiving funds",
+   "UPI inter-bank transfer policy RBI"
+  ],
+  "used_llm": true
+ },
+ "If I need USD cheque money fast, can the bank discount or buy the cheque for me?": {
+  "standalone": "Can a bank discount or purchase a USD cheque for me if I need the money quickly?",
+  "queries": [
+   "USD cheque discounting",
+   "foreign currency cheque purchase bank services",
+   "RBI foreign currency cheque discounting policy"
+  ],
+  "used_llm": true
+ },
+ "From when can I go to a branch to exchange the ₹2000 notes?": {
+  "standalone": "From when can I go to a branch to exchange the ₹2000 notes?",
+  "queries": [
+   "RBI 2000 rupee note exchange deadline",
+   "RBI 2000 rupee note exchange branch availability",
+   "RBI 2000 rupee note exchange policy"
+  ],
+  "used_llm": true
+ },
+ "When do banks have to replace my magnetic stripe card with an EMV chip‑and‑pin one?": {
+  "standalone": "When are banks required to replace my magnetic stripe card with an EMV chip‑and‑pin card?",
+  "queries": [
+   "RBI directive EMV chip‑and‑pin migration schedule",
+   "magnetic stripe card replacement EMV chip‑and‑pin RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Can my Indian company take deposits from non‑residents under Companies Act section 160?": {
+  "standalone": "Can an Indian company take deposits from non‑residents under Companies Act section 160?",
+  "queries": [
+   "Companies Act 2013 section 160 deposit taking by companies",
+   "non‑resident deposits Indian company section 160",
+   "RBI guidelines for non‑resident deposits by companies section 160"
+  ],
+  "used_llm": true
+ },
+ "Why did the state governments pass the Depositor Protection Act for financial establishments?": {
+  "standalone": "What was the rationale behind state governments enacting the Depositor Protection Act for financial establishments?",
+  "queries": [
+   "Depositor Protection Act state governments rationale",
+   "state level depositor protection legislation objectives",
+   "Depositor Protection Act financial establishments purpose"
+  ],
+  "used_llm": true
+ },
+ "What penalty do I face if I don’t keep the minimum balance in my account?": {
+  "standalone": "What penalty do I face if I don’t keep the minimum balance in my account?",
+  "queries": [
+   "minimum balance penalty scheduled commercial bank",
+   "minimum balance requirement penalty RBI guidelines",
+   "minimum balance maintenance fee RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "I have a Paytm Payments Bank wallet, can I close it and move the money to another bank?": {
+  "standalone": "Can I close my Paytm Payments Bank wallet and transfer the funds to another bank?",
+  "queries": [
+   "Paytm Payments Bank account closure procedure",
+   "fund transfer from Paytm Payments Bank to other bank",
+   "Paytm Payments Bank wallet closure and fund transfer guidelines"
+  ],
+  "used_llm": true
+ },
+ "How can I use my card at a POS terminal – dip, tap or swipe?": {
+  "standalone": "How can I use my card at a POS terminal – dip, tap or swipe?",
+  "queries": [
+   "POS terminal card dip EMV chip usage",
+   "contactless tap NFC payment POS acceptance",
+   "magnetic stripe swipe card payment RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Hey, what's the max cash I can pull out at a POS per transaction and per month?": {
+  "standalone": "What is the maximum cash amount that can be withdrawn at a POS per transaction and per month?",
+  "queries": [
+   "RBI cash withdrawal limit POS transaction",
+   "maximum cash withdrawal per month POS RBI",
+   "RBI Master Direction cash withdrawal limit POS"
+  ],
+  "used_llm": true
+ },
+ "If I have deposits in two banks that both shut down same day, are they insured separately?": {
+  "standalone": "If I have deposits in two banks that both shut down on the same day, are they insured separately?",
+  "queries": [
+   "DICGC deposit insurance cover limit",
+   "bank closure deposit insurance coverage",
+   "DICGC insurance for multiple banks"
+  ],
+  "used_llm": true
+ },
+ "Can I claim back my unclaimed money from the DEA Fund, and will I get interest?": {
+  "standalone": "Can I claim back my unclaimed money from the DEA Fund, and will I get interest?",
+  "queries": [
+   "unclaimed deposits UDGAM DEA Fund claim process",
+   "interest on unclaimed deposits UDGAM DEA Fund",
+   "unclaimed money recovery RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "What's the advantage of tokenising my card for transactions?": {
+  "standalone": "What are the advantages of tokenizing my card for transactions?",
+  "queries": [
+   "card tokenization benefits",
+   "RBI payment card tokenization guidelines",
+   "tokenization of payment card transactions"
+  ],
+  "used_llm": true
+ },
+ "What is the CBDC and Asset Tokenisation (CAT) Sandbox about?": {
+  "standalone": "What is the CBDC and Asset Tokenisation (CAT) Sandbox about?",
+  "queries": [
+   "Central Bank Digital Currency (CBDC) Sandbox",
+   "Asset Tokenisation Sandbox RBI",
+   "Digital Asset Tokenisation RBI sandbox"
+  ],
+  "used_llm": true
+ },
+ "Is the Model Education Loan Scheme 2022 available for RRBs, co‑ops, NBFCs or fintechs?": {
+  "standalone": "Is the Model Education Loan Scheme 2022 applicable to Regional Rural Banks, cooperative banks, non‑banking financial companies, or fintech entities?",
+  "queries": [
+   "Model Education Loan Scheme 2022 applicability RRB cooperative NBFC fintech",
+   "RBI Model Education Loan Scheme 2022 eligibility banks NBFCs fintechs",
+   "RBI Model Education Loan Scheme 2022 coverage RRBs NBFCs"
+  ],
+  "used_llm": true
+ },
+ "What does continuous clearing mean and how is it different from the old cheque clearing?": {
+  "standalone": "What does continuous clearing mean and how is it different from the old cheque clearing?",
+  "queries": [
+   "continuous clearing definition RBI",
+   "continuous clearing vs cheque clearing RBI",
+   "continuous clearing process RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Do loans to transport companies that only act as carriers for food processors count as priority sector?": {
+  "standalone": "Are loans to transport companies that solely act as carriers for food processors considered priority sector loans under RBI guidelines?",
+  "queries": [
+   "priority sector lending transport sector RBI",
+   "transport sector priority sector definition RBI",
+   "food processors transport company priority sector classification"
+  ],
+  "used_llm": true
+ },
+ "What happens to a resident's foreign currency account abroad when the account holder passes away?": {
+  "standalone": "What happens to a resident's foreign currency account abroad when the account holder passes away?",
+  "queries": [
+   "resident foreign currency account abroad death account closure",
+   "inheritance of foreign currency account abroad RBI foreign exchange regulations",
+   "transfer of foreign currency account to heirs after death"
+  ],
+  "used_llm": true
+ },
+ "How will stopping MLTGD from March 26 2025 affect the deposits already under the Gold Monetization Scheme?": {
+  "standalone": "What will be the impact on existing deposits under the Gold Monetization Scheme when the MLTGD is discontinued from March 26, 2025?",
+  "queries": [
+   "MLTGD discontinuation impact on Gold Monetization Scheme deposits",
+   "Gold Monetization Scheme deposit treatment post-MLTGD cessation",
+   "RBI MLTGD discontinuation effect on GMS deposits"
+  ],
+  "used_llm": true
+ },
+ "Can I claim any tax deduction on the interest or principal of my housing loan?": {
+  "standalone": "Can I claim any tax deduction on the interest or principal of my housing loan?",
+  "queries": [
+   "tax deduction housing loan interest",
+   "deduction principal housing loan section 80C",
+   "deduction interest housing loan section 24"
+  ],
+  "used_llm": true
+ },
+ "What does the MANI app do for visually impaired people?": {
+  "standalone": "What does the MANI app do for visually impaired people?",
+  "queries": [
+   "MANI app features for visually impaired",
+   "MANI app accessibility for visually impaired",
+   "MANI app RBI guidelines visually impaired"
+  ],
+  "used_llm": true
+ },
+ "Is there a yearly limit on how many Indo‑Nepal remittances I can send?": {
+  "standalone": "Is there a yearly limit on the number of Indo‑NePAL remittances I can send?",
+  "queries": [
+   "Indo‑NePAL remittance annual limit RBI",
+   "Indo‑NePAL remittance frequency limit",
+   "RBI guidelines on Indo‑NePAL remittance limits"
+  ],
+  "used_llm": true
+ },
+ "Under the Liberalised Remittance Scheme, are there any rules about the type of debt or equity I can invest in?": {
+  "standalone": "Under the Liberalised Remittance Scheme (LRS), what are the specific regulations regarding the types of debt or equity instruments that a resident Indian can invest in?",
+  "queries": [
+   "Liberalised Remittance Scheme investment restrictions",
+   "LRS eligible securities list",
+   "LRS permissible debt and equity instruments"
+  ],
+  "used_llm": true
+ },
+ "What are the key points of the MSME revival and rehabilitation framework?": {
+  "standalone": "What are the key points of the MSME revival and rehabilitation framework?",
+  "queries": [
+   "MSME revival and rehabilitation framework key points",
+   "MSME revival rehabilitation framework RBI guidelines",
+   "MSME revival rehabilitation framework objectives and implementation"
+  ],
+  "used_llm": true
+ },
+ "Can I pay for a foreign guest’s stay and travel expenses while they’re in India?": {
+  "standalone": "Is it permissible to pay for a foreign guest’s accommodation and travel expenses while they are in India?",
+  "queries": [
+   "payment of foreign guest accommodation expenses RBI guidelines",
+   "foreign guest travel expenses India RBI regulations",
+   "RBI foreign guest expense reimbursement policy"
+  ],
+  "used_llm": true
+ },
+ "What training requirements are there for franchisees in money‑changing businesses?": {
+  "standalone": "What training requirements are there for franchisees in money‑changing businesses?",
+  "queries": [
+   "RBI guidelines for money changing business franchisee training requirements",
+   "RBI Master Direction on money changing business franchisee training",
+   "RBI Circular on money changing business franchisee"
+  ],
+  "used_llm": true
+ },
+ "How does the beneficiary name lookup work in NEFT and how can I use it?": {
+  "standalone": "In the context of NEFT transactions, how does the beneficiary name lookup feature work and how can I use it?",
+  "queries": [
+   "NEFT beneficiary name lookup process",
+   "NEFT beneficiary name verification guidelines",
+   "NEFT beneficiary name lookup RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Do I need a licence or approval to run a new payment system in India?": {
+  "standalone": "Do I need a licence or approval to run a new payment system in India?",
+  "queries": [
+   "payment system licensing RBI",
+   "payment system operator approval RBI",
+   "payment system operator guidelines RBI"
+  ],
+  "used_llm": true
+ },
+ "Can the bank take back any excess pension amount that was mistakenly credited to my account?": {
+  "standalone": "Can the bank take back any excess pension amount that was mistakenly credited to my account?",
+  "queries": [
+   "pension credit reversal procedure RBI",
+   "excess pension credit correction bank guidelines",
+   "recovery of mistakenly credited pension amount"
+  ],
+  "used_llm": true
+ },
+ "I closed my small prepaid card with cash loading, can I reopen it after the 24‑month limit?": {
+  "standalone": "I closed my small prepaid card that was loaded with cash; can I reopen it after the 24‑month limit has expired?",
+  "queries": [
+   "RBI Master Direction on Prepaid Cards cash loading 24‑month limit reopening",
+   "prepaid card reactivation after closure RBI guidelines",
+   "prepaid card closure and reopening policy 24 months"
+  ],
+  "used_llm": true
+ },
+ "As an Indian resident, can I send money abroad to buy a house overseas?": {
+  "standalone": "As an Indian resident, am I allowed to remit funds abroad for the purpose of purchasing a property overseas?",
+  "queries": [
+   "RBI LRS guidelines for overseas property purchase",
+   "Foreign exchange regulations for purchasing overseas real estate",
+   "RBI foreign remittance for overseas property acquisition"
+  ],
+  "used_llm": true
+ },
+ "Do I need any special RTGS codes when sending money for FCRA purposes?": {
+  "standalone": "When sending money via RTGS for FCRA purposes, do I need any special RTGS codes?",
+  "queries": [
+   "FCRA RTGS code requirement",
+   "RTGS for FCRA remittance guidelines",
+   "Foreign Currency Remittance RTGS code FCRA"
+  ],
+  "used_llm": true
+ },
+ "What does ‘not permanently resident’ mean in the context of Indian tax rules?": {
+  "standalone": "What does the term 'not permanently resident' mean in the context of Indian tax rules?",
+  "queries": [
+   "definition of not permanently resident Indian tax rules",
+   "non-permanent resident tax status India",
+   "non-permanent resident definition Income Tax Act"
+  ],
+  "used_llm": true
+ },
+ "Is there a cap on how much I can remit under the Rupee Drawing Arrangement?": {
+  "standalone": "What is the maximum amount I can remit under the Rupee Drawing Arrangement?",
+  "queries": [
+   "Rupee Drawing Arrangement limit",
+   "RDA maximum remittance amount",
+   "RDA foreign exchange limits RBI"
+  ],
+  "used_llm": true
+ },
+ "What exactly is the Centralised Receipt and Processing Centre under RBI’s Ombudsman Scheme?": {
+  "standalone": "What exactly is the Centralised Receipt and Processing Centre under RBI’s Ombudsman Scheme?",
+  "queries": [
+   "Centralised Receipt and Processing Centre RBI Integrated Ombudsman Scheme",
+   "RBI Ombudsman Scheme complaint processing centre",
+   "RBI Integrated Ombudsman Scheme Centralised Receipt and Processing Centre"
+  ],
+  "used_llm": true
+ },
+ "Do banks have to do A2 reporting when they remit funds to a Special Non‑Resident Rupee account?": {
+  "standalone": "Do banks have to file A2 reporting when remitting funds to a Special Non‑Resident Rupee (SNRR) account?",
+  "queries": [
+   "A2 reporting requirement for remittance to Special Non-Resident Rupee account",
+   "RBI A2 reporting SNRR remittance",
+   "Special Non-Resident Rupee account A2 reporting guidelines"
+  ],
+  "used_llm": true
+ },
+ "Who is allowed to create a Funding Unit in the TReDS platform?": {
+  "standalone": "Who is allowed to create a Funding Unit in the TReDS platform?",
+  "queries": [
+   "TReDS platform Funding Unit eligibility RBI guidelines",
+   "eligible entities to create Funding Unit TReDS",
+   "RBI TReDS platform Funding Unit creation criteria"
+  ],
+  "used_llm": true
+ },
+ "Can you tell me what the UDGAM portal is for?": {
+  "standalone": "What is the purpose of the UDGAM portal?",
+  "queries": [
+   "unclaimed deposits UDGAM DEA Fund portal",
+   "UDGAM portal RBI unclaimed deposits",
+   "UDGAM portal purpose"
+  ],
+  "used_llm": true
+ },
+ "How do LRS limits work when I use UPI‑PayNow to send money abroad?": {
+  "standalone": "What are the LRS limits applicable when using UPI‑PayNow for remittance abroad?",
+  "queries": [
+   "LRS limit UPI PayNow",
+   "RBI LRS guidelines UPI PayNow",
+   "Foreign remittance via UPI PayNow LRS"
+  ],
+  "used_llm": true
+ },
+ "I got a cheque in US dollars, how is that different from a regular rupee cheque?": {
+  "standalone": "How is a cheque in US dollars different from a regular rupee cheque?",
+  "queries": [
+   "foreign currency cheque processing RBI",
+   "USD cheque settlement procedure",
+   "cross currency cheque RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Do I need to have an account with the bank to exchange my ₹2000 notes?": {
+  "standalone": "Do I need to have a bank account in order to exchange ₹2000 notes at a bank?",
+  "queries": [
+   "bank note exchange procedure RBI",
+   "bank account requirement for note exchange RBI",
+   "RBI note exchange policy"
+  ],
+  "used_llm": true
+ },
+ "Where can I find the phone numbers to lodge a complaint about an ATM?": {
+  "standalone": "Where can I find the phone numbers to lodge a complaint about an ATM?",
+  "queries": [
+   "ATM grievance redressal phone number RBI",
+   "RBI Integrated Ombudsman Scheme complaint phone number",
+   "ATM complaint phone number RBI"
+  ],
+  "used_llm": true
+ },
+ "What kind of bank account can I open as a tourist visiting India?": {
+  "standalone": "What type of bank account is available for a tourist visiting India?",
+  "queries": [
+   "Non-Resident Tourist Account RBI guidelines",
+   "Foreign Currency Non-Resident (FCNR) account for short-term visitors",
+   "Short Term Deposit Account (STDA) for foreign tourists"
+  ],
+  "used_llm": true
+ },
+ "Can you explain what Ponzi or multi‑level marketing schemes are?": {
+  "standalone": "What are Ponzi schemes and multi‑level marketing schemes?",
+  "queries": [
+   "Ponzi scheme definition RBI",
+   "multi-level marketing scheme RBI guidelines",
+   "Ponzi scheme RBI circular"
+  ],
+  "used_llm": true
+ },
+ "How can I check if I'm eligible for a loan?": {
+  "standalone": "How can I check if I am eligible for a loan?",
+  "queries": [
+   "loan eligibility criteria RBI",
+   "creditworthiness assessment guidelines for loan",
+   "loan eligibility documentation requirements"
+  ],
+  "used_llm": true
+ },
+ "After March 15, 2024, can I still add money to my Paytm Payments Bank via UPI or IMPS?": {
+  "standalone": "Is it still possible to add money to Paytm Payments Bank via UPI or IMPS after March 15, 2024?",
+  "queries": [
+   "Paytm Payments Bank UPI top-up policy",
+   "Paytm Payments Bank IMPS deposit regulation",
+   "Paytm Payments Bank UPI/IMPS deposit restrictions March 2024"
+  ],
+  "used_llm": true
+ },
+ "Who sets the cash withdrawal and purchase limits on my debit/credit card?": {
+  "standalone": "Which authority determines the cash withdrawal and purchase limits for my debit and credit cards?",
+  "queries": [
+   "RBI debit card cash withdrawal limit policy",
+   "RBI credit card purchase limit regulation",
+   "bank card transaction limit RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "Does a bank need RBI approval to offer cash withdrawal at its PoS terminals?": {
+  "standalone": "Does a bank need RBI approval to offer cash withdrawal at its PoS terminals?",
+  "queries": [
+   "RBI approval cash withdrawal at POS terminals",
+   "RBI guidelines cash withdrawal at POS",
+   "RBI circular cash withdrawal at POS terminals"
+  ],
+  "used_llm": true
+ },
+ "Who bears the cost of deposit insurance premiums?": {
+  "standalone": "In the context of RBI deposit insurance regulations, who bears the cost of deposit insurance premiums?",
+  "queries": [
+   "deposit insurance premium cost bearer",
+   "RBI deposit insurance premium payment responsibility",
+   "DICGC premium payment obligation"
+  ],
+  "used_llm": true
+ },
+ "Hey, can you tell me how to see my mortgage payment history?": {
+  "standalone": "How can I view my mortgage payment history?",
+  "queries": [
+   "mortgage payment history retrieval",
+   "mortgage payment record statement",
+   "mortgage payment history RBI guidelines"
+  ],
+  "used_llm": true
+ },
+ "I want to drop my loan application, how do I cancel it or close the loan?": {
+  "standalone": "How can I cancel or close my loan application?",
+  "queries": [
+   "loan application cancellation procedure",
+   "loan closure process RBI guidelines",
+   "loan account closure RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "What's the best way to get in touch with your customer service team?": {
+  "standalone": "How can I contact the RBI customer service team?",
+  "queries": [
+   "RBI customer service contact",
+   "RBI customer support procedures",
+   "RBI customer service telephone number"
+  ],
+  "used_llm": true
+ },
+ "Can I speak to a real human agent instead of the bot?": {
+  "standalone": "Can I speak to a real human agent instead of the bot?",
+  "queries": [
+   "customer grievance redressal escalation procedures RBI",
+   "RBI customer service contact guidelines",
+   "RBI complaint handling and escalation process"
+  ],
+  "used_llm": true
+ },
+ "The ATM ate my card, how can I get it back?": {
+  "standalone": "I lost my ATM card because the ATM retained it; how can I retrieve it?",
+  "queries": [
+   "ATM retained card recovery procedure",
+   "ATM card retrieval guidelines RBI",
+   "ATM retained card retrieval process bank policy"
+  ],
+  "used_llm": true
+ },
+ "Where can I find out the annual fee for my credit card?": {
+  "standalone": "Where can I find out the annual fee for my credit card?",
+  "queries": [
+   "Credit Card Annual Fee disclosure",
+   "Annual Fee for Credit Card RBI guidelines",
+   "Credit Card Annual Fee notification"
+  ],
+  "used_llm": true
+ },
+ "How do I check the payments I've made on my loan?": {
+  "standalone": "How can I check the payments I have made on my loan?",
+  "queries": [
+   "loan repayment schedule statement",
+   "loan repayment history RBI guidelines",
+   "loan payment record online banking"
+  ],
+  "used_llm": true
+ },
+ "Can you show me the fees and charges applied to my account?": {
+  "standalone": "What are the fees and charges applied to my account?",
+  "queries": [
+   "account maintenance charges",
+   "fees and charges for savings account",
+   "RBI guidelines on account maintenance fees"
+  ],
+  "used_llm": true
+ },
+ "I need to see my recent transactions, how do I do that?": {
+  "standalone": "How can I view my recent transactions in my bank account?",
+  "queries": [
+   "transaction history retrieval online banking",
+   "account statement download RBI guidelines",
+   "view recent transaction history RBI procedures"
+  ],
+  "used_llm": true
+ },
+ "What's the process to open a new bank account with you?": {
+  "standalone": "What is the process to open a new bank account with your bank?",
+  "queries": [
+   "account opening procedure RBI guidelines",
+   "customer identification process KYC bank account opening",
+   "new account opening documentation requirements RBI"
+  ],
+  "used_llm": true
+ },
+ "Will my video‑call identity verification data stay on the bank’s own servers and be encrypted?": {
+  "standalone": "Will the video‑call identity verification data be stored on the bank’s servers and encrypted?",
+  "queries": [
+   "Video based Customer Identification Process V-CIP data encryption",
+   "RBI data retention policy for V-CIP records",
+   "bank data protection video KYC storage"
+  ],
+  "used_llm": true
+ },
+ "Can the bank use a third‑party’s KYC check for my large transaction?": {
+  "standalone": "Is a bank permitted to rely on a third‑party’s KYC verification for processing a large transaction?",
+  "queries": [
+   "third party KYC verification large transaction RBI guidelines",
+   "use of third party KYC for large transaction RBI policy",
+   "customer identification process third party KYC large transaction"
+  ],
+  "used_llm": true
+ },
+ "Do I need RBI approval to open an account as a Pakistani student?": {
+  "standalone": "Do I need RBI approval to open an account as a Pakistani student?",
+  "queries": [
+   "RBI approval for foreign student account opening",
+   "RBI guidelines for foreign students opening bank accounts",
+   "RBI foreign student banking regulations"
+  ],
+  "used_llm": true
+ },
+ "What happens if the CNO freezes my assets under Section 12A?": {
+  "standalone": "What happens if the Central Bank of India freezes my assets under Section 12A of the RBI regulations?",
+  "queries": [
+   "Section 12A asset freeze RBI procedure",
+   "CNO asset seizure Section 12A enforcement action",
+   "RBI Section 12A asset freeze implications"
+  ],
+  "used_llm": true
+ },
+ "Do I have to give my Aadhaar number when opening an account or getting a subsidy?": {
+  "standalone": "Do I have to provide my Aadhaar number when opening a bank account or applying for a subsidy?",
+  "queries": [
+   "Aadhaar mandatory KYC for bank account opening RBI guidelines",
+   "Aadhaar requirement for subsidy eligibility RBI circular",
+   "Aadhaar linkage for bank account opening and subsidy eligibility"
+  ],
+  "used_llm": true
+ },
+ "Will the bank cross‑cheque my ‘at‑par’ cheque as account‑payee automatically?": {
+  "standalone": "Will the bank automatically cross‑cheque an at‑par cheque as account‑payee?",
+  "queries": [
+   "RBI Master Direction cheque endorsement account payee",
+   "Cross‑cheque at‑par cheque RBI guidelines",
+   "Cheque endorsement policy account payee cross‑cheque"
+  ],
+  "used_llm": true
+ },
+ "If a designated person wants to buy gold from me, must the dealer report it?": {
+  "standalone": "Does a gold dealer have to report a transaction when a designated person purchases gold from me?",
+  "queries": [
+   "Gold Dealer Reporting to RBI",
+   "Gold Dealer Reporting Guidelines",
+   "Gold Dealer Transaction Reporting"
+  ],
+  "used_llm": true
+ },
+ "Can I pay for a demand draft over ₹50,000 in cash?": {
+  "standalone": "Is it permissible to pay for a demand draft exceeding ₹50,000 in cash?",
+  "queries": [
+   "cash payment for demand draft RBI guidelines",
+   "cash limit for demand draft RBI Master Direction",
+   "RBI circular on cash deposits for demand drafts"
+  ],
+  "used_llm": true
+ },
+ "How does India’s FATF membership protect my money from laundering?": {
+  "standalone": "How does India’s membership in the Financial Action Task Force (FATF) protect my money from money laundering?",
+  "queries": [
+   "India FATF compliance measures money laundering protection",
+   "RBI anti-money laundering regulations India FATF standards",
+   "FATF recommendations implementation Indian banking sector"
+  ],
+  "used_llm": true
+ },
+ "Does the bank check daily if my account is linked to any designated terrorist?": {
+  "standalone": "Does the bank conduct daily checks to determine whether my account is linked to any designated terrorist entities?",
+  "queries": [
+   "daily sanctions screening bank account",
+   "designation of terrorist organization RBI guidelines",
+   "anti-money laundering sanctions screening procedures"
+  ],
+  "used_llm": true
+ },
+ "Do I need to update my KYC documents even if my details haven’t changed?": {
+  "standalone": "Do I need to update my KYC documents even if my personal details have not changed?",
+  "queries": [
+   "RBI Master Direction on KYC update requirement for unchanged details",
+   "Customer Identification Process (CIP) mandatory KYC update even if no change in personal information",
+   "RBI guidelines on KYC document renewal for unchanged customer details"
+  ],
+  "used_llm": true
+ },
+ "What reference number should I expect on a domestic wire transfer from my account?": {
+  "standalone": "When I initiate a domestic wire transfer from my account, what reference number will be displayed?",
+  "queries": [
+   "NEFT transaction reference number",
+   "RTGS transaction reference number",
+   "domestic wire transfer reference number RBI"
+  ],
+  "used_llm": true
+ },
+ "If my bank’s overseas branch follows different KYC rules, which ones apply to me?": {
+  "standalone": "Which KYC rules apply to me if my bank’s overseas branch follows different KYC rules?",
+  "queries": [
+   "RBI Master Direction on KYC for foreign branches",
+   "Customer Identification Process (CIP) for overseas bank branches",
+   "Video based Customer Identification Process (V-CIP) applicability to Indian customers in foreign branches"
+  ],
+  "used_llm": true
+ },
+ "Does my bank follow international anti‑money‑laundering standards like FATF?": {
+  "standalone": "Does my bank follow international anti‑money laundering standards such as FATF?",
+  "queries": [
+   "FATF compliance Indian banks",
+   "RBI anti‑money laundering guidelines FATF",
+   "Indian banking sector FATF standards implementation"
+  ],
+  "used_llm": true
+ },
+ "Are my family members treated like PEPs for bank compliance checks?": {
+  "standalone": "Are my family members treated as Politically Exposed Persons (PEPs) for bank compliance checks?",
+  "queries": [
+   "family members PEP status bank compliance",
+   "PEP screening family members RBI guidelines",
+   "banking compliance PEP family members RBI circular"
+  ],
+  "used_llm": true
+ },
+ "How can I get my frozen funds unfrozen if I’m not a designated person?": {
+  "standalone": "How can I get my frozen funds unfrozen if I am not a designated person?",
+  "queries": [
+   "RBI frozen account unfreezing procedure",
+   "RBI account freezing and unfreezing guidelines",
+   "RBI Master Direction on frozen accounts and authorized signatory"
+  ],
+  "used_llm": true
+ },
+ "What happens if a designated person tries to do a transaction with my bank?": {
+  "standalone": "What happens if a designated person attempts to execute a transaction on my bank account?",
+  "queries": [
+   "Designated Person transaction bank account RBI Master Direction",
+   "unauthorised electronic banking transaction customer liability",
+   "Video based Customer Identification Process V-CIP designated person"
+  ],
+  "used_llm": true
+ },
+ "Can a bank’s business correspondent update my address KYC electronically?": {
+  "standalone": "Is it permissible for a bank’s business correspondent to update my address KYC electronically?",
+  "queries": [
+   "Business Correspondent electronic KYC update",
+   "RBI Master Direction on address KYC update by Business Correspondent",
+   "Electronic KYC procedures for Business Correspondent"
+  ],
+  "used_llm": true
+ },
+ "How does a prisoner open and keep a bank account active?": {
+  "standalone": "How can a prisoner open and maintain an active bank account?",
+  "queries": [
+   "RBI Master Direction on banking services for prisoners",
+   "RBI Circular on banking for incarcerated persons",
+   "RBI guidelines on account opening for prisoners"
+  ],
+  "used_llm": true
+ },
+ "What counts as a suspicious transaction that the bank must report?": {
+  "standalone": "What transactions are considered suspicious and must be reported by the bank?",
+  "queries": [
+   "RBI definition of suspicious transaction reporting",
+   "RBI Master Direction on suspicious transaction reporting",
+   "RBI guidelines for reporting suspicious transactions"
+  ],
+  "used_llm": true
+ },
+ "Can a foreign government or sovereign fund invest in India through the PIS route?": {
+  "standalone": "Is it permissible for a foreign government or sovereign fund to invest in India through the Portfolio Investment Scheme (PIS) route?",
+  "queries": [
+   "Portfolio Investment Scheme foreign government investment",
+   "PIS eligibility foreign sovereign fund",
+   "RBI PIS guidelines foreign government"
+  ],
+  "used_llm": true
+ },
+ "What if I don’t have my own mobile number for OTP verification on the CAF?": {
+  "standalone": "What should I do if I do not have a personal mobile number for OTP verification while filling the Customer Acknowledgement Form (CAF) as per RBI guidelines?",
+  "queries": [
+   "CAF OTP verification alternative mobile number RBI",
+   "RBI guidelines for OTP verification in Customer Acknowledgement Form",
+   "Customer Acknowledgement Form mobile number requirement RBI"
+  ],
+  "used_llm": true
+ },
+ "Who all are considered “regulated entities” under RBI rules?": {
+  "standalone": "Which entities are considered regulated entities under RBI rules?",
+  "queries": [
+   "RBI regulated entities definition",
+   "RBI Master Direction regulated entities list",
+   "RBI regulated entities under banking regulations"
+  ],
+  "used_llm": true
+ },
+ "Is a bank without any physical office in India considered a shell bank?": {
+  "standalone": "Is a bank that has no physical office in India considered a shell bank?",
+  "queries": [
+   "definition shell bank RBI",
+   "bank without physical presence India shell bank regulation",
+   "RBI guidelines on foreign banks operating without physical office India"
+  ],
+  "used_llm": true
+ },
+ "Am I allowed to fund activities related to weapons of mass destruction?": {
+  "standalone": "Is it permissible for me to provide financial support to activities related to weapons of mass destruction?",
+  "queries": [
+   "RBI Master Direction on sanctions prohibited activities WMD",
+   "RBI prohibition on financing weapons of mass destruction",
+   "RBI sanctions policy WMD financing"
+  ],
+  "used_llm": true
+ },
+ "What details must be included for an international wire transfer?": {
+  "standalone": "When initiating an international wire transfer, what details must be included?",
+  "queries": [
+   "international wire transfer required details RBI guidelines",
+   "SWIFT transfer information required beneficiary bank details",
+   "cross-border remittance beneficiary details IBAN SWIFT code"
+  ],
+  "used_llm": true
+ },
+ "What happens if a transaction is linked to someone on the designated list?": {
+  "standalone": "What are the consequences for a transaction that is linked to a person on the RBI designated list?",
+  "queries": [
+   "RBI designated list transaction sanctions",
+   "RBI designated list person transaction restrictions",
+   "RBI designated list prohibited transaction procedures"
+  ],
+  "used_llm": true
+ },
+ "When do I need to provide CDD information for a walk‑in transaction?": {
+  "standalone": "When do I need to provide Customer Due Diligence (CDD) information for a walk‑in transaction at a bank?",
+  "queries": [
+   "Customer Due Diligence walk‑in transaction RBI guidelines",
+   "CDD requirement for walk‑in transaction RBI Master Direction",
+   "CDD walk‑in transaction policy RBI"
+  ],
+  "used_llm": true
+ },
+ "What should the bank do if they suspect my funds are linked to a prohibited entity?": {
+  "standalone": "What actions must a bank take when it suspects that a customer's funds are linked to a prohibited entity?",
+  "queries": [
+   "prohibited entity customer due diligence RBI guidelines",
+   "bank action prohibited entity funds sanctions compliance",
+   "RBI prohibited entity sanctions compliance procedures"
+  ],
+  "used_llm": true
+ },
+ "Do I need to show my PAN when buying a third‑party product as a walk‑in customer?": {
+  "standalone": "Do I need to provide my PAN when purchasing a third‑party product as a walk‑in customer?",
+  "queries": [
+   "PAN verification requirement for walk‑in customer third‑party product purchase",
+   "KYC Customer Identification Process walk‑in customer PAN requirement RBI",
+   "RBI guidelines on PAN for third‑party product purchase"
+  ],
+  "used_llm": true
+ },
+ "If I’m buying a house, will the registrar check if I’m on any watch list?": {
+  "standalone": "Will the registrar check if I am on any watch list when I am buying a house?",
+  "queries": [
+   "property registration watch list verification",
+   "registrar check for watch list RBI guidelines",
+   "watch list compliance in property registration"
+  ],
+  "used_llm": true
+ },
+ "Who makes sure my bank follows KYC rules and how do I know who that person is?": {
+  "standalone": "Which authority ensures that my bank complies with KYC regulations, and how can I identify that person?",
+  "queries": [
+   "RBI KYC compliance monitoring authority",
+   "RBI Customer Identification Process enforcement officer",
+   "RBI KYC compliance officer bank"
+  ],
+  "used_llm": true
+ },
+ "What happens to my money if it’s linked to a sanctioned person?": {
+  "standalone": "What are the consequences for my bank account and funds if they are linked to a sanctioned individual?",
+  "queries": [
+   "sanctioned person account freeze RBI guidelines",
+   "RBI sanctions on bank deposits and account closure",
+   "proceedings on sanctioned persons account management RBI"
+  ],
+  "used_llm": true
+ },
+ "Can I register a company if a sanctioned individual is a shareholder?": {
+  "standalone": "Is it permissible to register a company in India when one of the shareholders is a sanctioned individual under RBI or other international sanctions?",
+  "queries": [
+   "sanctioned individual shareholder company registration RBI guidelines",
+   "RBI Master Direction on sanctioned persons as shareholders",
+   "Foreign Exchange Management Act sanctions shareholder company incorporation"
+  ],
+  "used_llm": true
+ },
+ "How does my bank decide if a foreign correspondent bank is safe to deal with?": {
+  "standalone": "What criteria does a bank use to assess the safety of a foreign correspondent bank?",
+  "queries": [
+   "correspondent banking risk assessment RBI guidelines",
+   "foreign correspondent bank safety criteria RBI Master Direction",
+   "RBI correspondent banking prudential norms"
+  ],
+  "used_llm": true
+ },
+ "Will bank staff get training on how to handle my KYC info?": {
+  "standalone": "Will bank staff receive training on how to handle my KYC information?",
+  "queries": [
+   "RBI guidelines on staff training for KYC compliance",
+   "bank staff training on Customer Identification Process (CIP)",
+   "RBI directive on KYC handling procedures for bank employees"
+  ],
+  "used_llm": true
+ },
+ "Can I use a self‑declaration if my current address differs from Aadhaar?": {
+  "standalone": "Is a self‑declaration acceptable for address verification when my current address differs from the address on my Aadhaar card?",
+  "queries": [
+   "Self‑Declaration for Address Verification RBI guidelines",
+   "Customer Identification Process address discrepancy Aadhaar mismatch",
+   "RBI address verification procedures for non‑Aadhaar address"
+  ],
+  "used_llm": true
+ },
+ "What documents does a company need to open a bank account?": {
+  "standalone": "What documents does a company need to open a bank account?",
+  "queries": [
+   "documents required for opening a corporate bank account",
+   "corporate account opening documentation RBI guidelines",
+   "company bank account opening documents RBI Master Direction"
+  ],
+  "used_llm": true
+ },
+ "How long does the bank have to settle my unauthorized transaction complaint?": {
+  "standalone": "How long does the bank have to settle my unauthorized electronic banking transaction complaint?",
+  "queries": [
+   "RBI guidelines on settlement period for unauthorised electronic banking transaction customer liability",
+   "time limit for bank to resolve unauthorised electronic banking transaction complaint",
+   "RBI deadline for bank to settle unauthorised electronic banking transaction"
+  ],
+  "used_llm": true
+ },
+ "What does the bank do if I’m found on a designated persons list?": {
+  "standalone": "What actions does a bank take if a customer is found on a designated persons list?",
+  "queries": [
+   "designated persons list RBI guidelines",
+   "bank compliance with designated persons list",
+   "bank action on designated persons list inclusion"
+  ],
+  "used_llm": true
+ }
+}

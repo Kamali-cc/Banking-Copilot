@@ -1,0 +1,17 @@
+{
+  "train_utterances": 15227,
+  "intents": 34,
+  "heldout_intent_accuracy": 0.9747,
+  "heldout_route_accuracy": 0.9787,
+  "route_f1": {
+    "action": 0.9707,
+    "calculator": 0.9811,
+    "knowledge": 0.9852,
+    "out_of_scope": 0.9761,
+    "smalltalk": 0.9608
+  },
+  "banking77_false_refusal_rate": 0.0451,
+  "banking77_n": 3080,
+  "clinc_oos_recall": 0.809,
+  "clinc_oos_n": 1000
+}

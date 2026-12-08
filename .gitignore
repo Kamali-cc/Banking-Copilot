@@ -1,0 +1,21 @@
+# secrets & local state
+.env
+runtime/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# raw downloads are reproducible with `python scripts/fetch_data.py`
+data/raw/rbi_faqs/
+data/raw/rbi_regulations/
+data/raw/hf/
+data/eval/*.tmp
+
+# only the production index is committed; comparison indexes are rebuilt for evaluation
+artifacts/index/*
+!artifacts/index/baai_bge_small_en_v1_5/
+
+reports/e2e_progress.jsonl

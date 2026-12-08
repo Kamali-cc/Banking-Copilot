@@ -1,0 +1,10 @@
+{"history": ["How does NEFT work?"], "question": "Is there any charge for it if I do it online?", "gold_title_contains": "NEFT", "answer_keyword": "charges"}
+{"history": ["What is the RBI ombudsman scheme?"], "question": "How long do I have to wait before I can complain to them?", "gold_title_contains": "Ombudsman", "answer_keyword": "complaint"}
+{"history": ["What is deposit insurance?"], "question": "What is the maximum amount covered?", "gold_title_contains": "Deposit Insurance", "answer_keyword": "maximum"}
+{"history": ["Tell me about RTGS"], "question": "What is the minimum amount I can send with it?", "gold_title_contains": "RTGS", "answer_keyword": "minimum"}
+{"history": ["What are prepaid payment instruments?"], "question": "Can I withdraw cash from them?", "gold_title_contains": "Prepaid", "answer_keyword": "cash"}
+{"history": ["What is card tokenisation?"], "question": "Is it mandatory for me to do it?", "gold_title_contains": "Tokenisation", "answer_keyword": "mandatory"}
+{"history": ["What is the Liberalised Remittance Scheme?"], "question": "What is the limit per year?", "gold_title_contains": "Liberalised", "answer_keyword": "USD"}
+{"history": ["I want to know about education loans"], "question": "Do I need to give collateral for it?", "gold_title_contains": "Education", "answer_keyword": "collateral"}
+{"history": ["What is the UDGAM portal?"], "question": "Who can register on it?", "gold_title_contains": "UDGAM", "answer_keyword": "register"}
+{"history": ["How does cheque clearing work now?"], "question": "How fast will the money reach my account?", "gold_title_contains": "Cheque", "answer_keyword": "clear"}
